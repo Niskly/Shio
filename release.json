@@ -1,10 +1,10 @@
 {
-  "version": "1.43.2",
-  "versionCode": 183,
-  "date": "2026-11-28",
+  "version": "1.43.3",
+  "versionCode": 184,
+  "date": "2026-11-29",
   "min_android": "8.0",
   "notes": [
-    "Covers page shows the standard empty state instead of a Retry button"
+    "Reset password page"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

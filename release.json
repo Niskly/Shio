@@ -1,10 +1,10 @@
 {
-  "version": "1.43.3",
-  "versionCode": 184,
+  "version": "1.43.4",
+  "versionCode": 185,
   "date": "2026-11-29",
   "min_android": "8.0",
   "notes": [
-    "Reset password page"
+    "reset page fix"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

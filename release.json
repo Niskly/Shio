@@ -1,10 +1,10 @@
 {
-  "version": "1.43.6",
-  "versionCode": 187,
+  "version": "1.43.7",
+  "versionCode": 188,
   "date": "2026-11-29",
   "min_android": "8.0",
   "notes": [
-    "New changes"
+    "Fix photo upload on new account setup (no longer shows 'Verify you're human' when captcha is still running in background)"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

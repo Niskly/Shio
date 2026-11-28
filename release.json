@@ -1,10 +1,10 @@
 {
-  "version": "1.43.5",
-  "versionCode": 186,
+  "version": "1.43.6",
+  "versionCode": 187,
   "date": "2026-11-29",
   "min_android": "8.0",
   "notes": [
-    "email verfication"
+    "New changes"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

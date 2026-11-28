@@ -1,10 +1,21 @@
 {
-  "version": "1.43.0",
-  "versionCode": 181,
-  "date": "2026-11-27",
+  "version": "1.43.1",
+  "versionCode": 182,
+  "date": "2026-11-28",
   "min_android": "8.0",
   "notes": [
-    "V1"
+    "Email verify, forgot password and set password pages animate in and out like every other page",
+    "System Default theme: black background, white owl logo",
+    "Owl logo replaces the character on every screen and icon",
+    "Text on accent buttons and rows is dark on light-coloured themes",
+    "Fixed a crash when pressing back on a WebView page",
+    "Custom themes: launcher icon and launch screen match light themes too",
+    "Verify email and forgot password use a 6-digit code",
+    "Sheets open and close smoothly",
+    "Home: rows no longer jump when covers finish loading",
+    "Profile picker: tiles wrap to a second row on narrow phones, and show avatar decorations",
+    "Status and navigation bars follow your theme from the first frame",
+    "Export: checkboxes with the site logo and name"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

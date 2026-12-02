@@ -1,10 +1,16 @@
 {
-  "version": "1.43.10",
-  "versionCode": 191,
-  "date": "2026-11-29",
+  "version": "1.43.11",
+  "versionCode": 192,
+  "date": "2026-12-02",
   "min_android": "8.0",
   "notes": [
-    "Fix photo upload on new account setup (no longer shows 'Verify you're human' when captcha is still running in background)"
+    "Every page now fades in",
+    "New Edit profile page with decorations and banner",
+    "Recently Updated matches New Chapters",
+    "Fixed Guest taking your account",
+    "Fixed the forgot password page jumping",
+    "Loading circle is now a simple ring",
+    "Launch logo size now matches the intro"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

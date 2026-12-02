@@ -1,12 +1,11 @@
 {
-  "version": "1.43.15",
-  "versionCode": 196,
+  "version": "1.43.16",
+  "versionCode": 197,
   "date": "2026-12-02",
   "min_android": "8.0",
   "notes": [
-    "Exact New Chapters times",
-    "Home shows Manga / Anime / Novel",
-    "Sync switches for Comick and AniList"
+    "Every page fades in, tabs too",
+    "Fixed New Chapters times and order with Comick connected"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

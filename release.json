@@ -1,11 +1,22 @@
 {
-  "version": "1.43.16",
-  "versionCode": 197,
+  "version": "1.43.17",
+  "versionCode": 198,
   "date": "2026-12-02",
   "min_android": "8.0",
   "notes": [
     "Every page fades in, tabs too",
-    "Fixed New Chapters times and order with Comick connected"
+    "New Chapters: exact times and order, with or without Comick",
+    "Recently Updated matches New Chapters",
+    "Short times: 30m",
+    "Home title shows Manga / Anime / Novel",
+    "Edit profile: avatar, decorations, banner, display name and username",
+    "Voice actors on the cast",
+    "Sync switches for Comick and AniList",
+    "Wavy loading circle",
+    "Fixed Guest taking your account",
+    "Fixed the forgot password page jumping",
+    "Notifications: last checked under the empty state",
+    "Launch logo matches the intro"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

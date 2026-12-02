@@ -1,16 +1,10 @@
 {
-  "version": "1.43.11",
-  "versionCode": 192,
+  "version": "1.43.12",
+  "versionCode": 193,
   "date": "2026-12-02",
   "min_android": "8.0",
   "notes": [
-    "Every page now fades in",
-    "New Edit profile page with decorations and banner",
-    "Recently Updated matches New Chapters",
-    "Fixed Guest taking your account",
-    "Fixed the forgot password page jumping",
-    "Loading circle is now a simple ring",
-    "Launch logo size now matches the intro"
+    "Fixed pages flashing black when opening"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

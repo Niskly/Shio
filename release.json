@@ -1,21 +1,18 @@
 {
-  "version": "1.43.24",
-  "versionCode": 205,
+  "version": "1.43.25",
+  "versionCode": 206,
   "date": "2026-12-03",
   "min_android": "8.0",
   "notes": [
+    "Covers back on notifications",
+    "Sync now merges both ways (Comick, AniList, MangaBaka)",
+    "Cleaner connection rows",
+    "Faster Library / History refresh",
     "Smooth pull to refresh on every page",
-    "Counts on voice actor rows",
-    "Notifications: just Shio, no extra text",
     "Comick anime sync matches better",
-    "MangaBaka sync shows what it found",
-    "Fixed double logo in notifications",
     "Anime: only released episodes",
     "Downloads: player and readers only use downloaded episodes / chapters",
-    "Profile top bar like series pages",
-    "Connections: on/off switches and dropdowns",
-    "Novels now use MangaBaka",
-    "Comick sync goes both ways"
+    "Novels now use MangaBaka"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

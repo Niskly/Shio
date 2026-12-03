@@ -1,9 +1,10 @@
 {
-  "version": "1.43.20",
-  "versionCode": 201,
+  "version": "1.43.21",
+  "versionCode": 202,
   "date": "2026-12-03",
   "min_android": "8.0",
   "notes": [
+    "Real push for new chapters and episodes",
     "Comick sync goes both ways",
     "Title layout: on or under the cover",
     "Edit profile: photo and banner tiles",

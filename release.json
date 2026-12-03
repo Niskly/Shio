@@ -1,16 +1,19 @@
 {
-  "version": "1.43.21",
-  "versionCode": 202,
+  "version": "1.43.22",
+  "versionCode": 203,
   "date": "2026-12-03",
   "min_android": "8.0",
   "notes": [
-    "Real push for new chapters and episodes",
+    "Pull to refresh on every page, with the wavy loader",
+    "Real squircle UI style",
+    "Novels now use MangaBaka",
+    "MangaBaka connection: manga and novels, both ways",
+    "AniList: Sync novels, manga sync both ways",
     "Comick sync goes both ways",
-    "Title layout: on or under the cover",
-    "Edit profile: photo and banner tiles",
-    "Comick: sync anime",
-    "New import / export sheets",
-    "Account is only made after the email code"
+    "Black and white widgets with real cover previews",
+    "New notification icon",
+    "No logo on launch, intro and sign in",
+    "Title layout: on or under the cover"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

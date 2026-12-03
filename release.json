@@ -1,16 +1,15 @@
 {
-  "version": "1.43.19",
-  "versionCode": 200,
+  "version": "1.43.20",
+  "versionCode": 201,
   "date": "2026-12-03",
   "min_android": "8.0",
   "notes": [
+    "Comick sync goes both ways",
+    "Title layout: on or under the cover",
+    "Edit profile: photo and banner tiles",
     "Comick: sync anime",
     "New import / export sheets",
-    "Account is only made after the email code",
-    "Edit profile saves by itself",
-    "Every page fades in, tabs too",
-    "Exact New Chapters times",
-    "Voice actors on the cast"
+    "Account is only made after the email code"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

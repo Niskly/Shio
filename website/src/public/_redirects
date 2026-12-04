@@ -1,3 +1,6 @@
+# Only shios.me: the Netlify address sends everyone there
+https://shioapp.netlify.app/*         https://shios.me/:splat                            301!
+
 # The APK: served from GitHub (33 MB doesn't use Netlify bandwidth), same Download button
 /shio.apk                             https://github.com/Niskly/Shio/raw/main/shio.apk   302
 

@@ -41,7 +41,7 @@ const steps = [
         <section v-if="rel.notes.length" class="notes">
           <h2>What's new in {{ rel.version }}</h2>
           <ul>
-            <li v-for="n in rel.notes" :key="n"><span class="sq" />{{ n }}</li>
+            <li v-for="(n, i) in rel.notes" :key="n"><span class="num">{{ i + 1 }}</span>{{ n }}</li>
           </ul>
         </section>
 
@@ -79,9 +79,9 @@ h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; f
 .notes, .steps { margin-top: 40px; }
 .sub { margin: -6px 0 0 !important; color: var(--s-muted); font-size: 14.5px; }
 .sub b { color: #fff; }
-.notes ul { list-style: none; margin: 0; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; background: var(--s-panel); border-radius: var(--s-radius); }
+.notes ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .notes li { display: flex; align-items: baseline; gap: 12px; margin: 0; color: #dcdcdc; font-size: 15px; line-height: 1.5; }
-.sq { flex: none; width: 8px; height: 8px; background: #fff; transform: translateY(-2px); }
+.num { flex: none; min-width: 18px; font-family: var(--s-marker); font-size: 19px; line-height: 1; color: #fff; }
 .steps ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .steps li { display: flex; gap: 16px; margin: 0; padding: 18px 20px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius); }
 .n { flex: none; display: grid; place-items: center; width: 32px; height: 32px; background: #fff; color: #000; font-weight: 900; border-radius: var(--s-radius); }

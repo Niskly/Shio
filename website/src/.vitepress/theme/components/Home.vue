@@ -94,8 +94,9 @@ const faq = [
             </span>
           </h1>
           <p class="lead">
-            Manga, anime and light novels in one clean black and white app.
-            Plug in the extension repos you already use, sync with Comick, AniList and MangaBaka, and take it all offline.
+            <span class="long">Manga, anime and light novels in one clean black and white app.
+              Plug in the extension repos you already use, sync with Comick, AniList and MangaBaka, and take it all offline.</span>
+            <span class="short">Manga, anime and novels in one app. Your extensions, synced and offline.</span>
           </p>
           <div class="ctas">
             <a class="btn primary" :href="APK_URL" download>Download APK</a>
@@ -120,7 +121,7 @@ const faq = [
               </div>
             </Transition>
           </div>
-          <Phone :width="272" class="hero-phone">
+          <Phone :width="240" class="hero-phone">
             <Transition name="screen">
               <AppHome :key="mode.k" :mode="mode.k" />
             </Transition>
@@ -168,7 +169,7 @@ const faq = [
       </div>
       <div class="shots">
         <figure v-for="s in shots" :key="s.k" class="shot">
-          <Phone :width="236">
+          <Phone :width="216" class="shot-phone">
             <AppHome v-if="s.k === 'home'" mode="manga" />
             <AppSeries v-else-if="s.k === 'series'" />
             <AppReader v-else />
@@ -209,27 +210,6 @@ const faq = [
       </div>
     </section>
 
-    <!-- ───── final cta ───── -->
-    <section class="final">
-      <div class="wrap">
-        <div class="final-card">
-          <img src="/img/app-square.png" alt="" class="app-icon" width="104" height="104">
-          <div class="fc-text">
-            <h2>Get <span class="mk">Shio</span></h2>
-            <p>Manga, anime and novels in one app. Free, no ads, updates itself.</p>
-            <div class="fc-chips">
-              <span>v{{ rel.version }}</span>
-              <span>Android {{ rel.minAndroid }}+</span>
-              <span v-if="rel.sizeMb">{{ rel.sizeMb }} MB</span>
-            </div>
-          </div>
-          <div class="fc-btns">
-            <a class="btn primary" :href="APK_URL" download>Download APK</a>
-            <a class="btn ghost" href="/docs/download">What's new</a>
-          </div>
-        </div>
-      </div>
-    </section>
   </div>
 </template>
 
@@ -289,6 +269,7 @@ h1 {
 .word-enter-from { opacity: 0; transform: translateY(0.35em); filter: blur(6px); }
 .word-leave-to { opacity: 0; transform: translateY(-0.35em); filter: blur(6px); }
 .lead { max-width: 540px; font-size: 18px; line-height: 1.6; color: #cfcfcf; }
+.lead .short { display: none; }
 .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .ctas.center { justify-content: center; }
 .fine { margin-top: 16px; font-size: 13px; font-weight: 600; color: var(--s-muted); }
@@ -348,7 +329,7 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
 .shots { display: flex; justify-content: center; gap: 56px; padding: 8px 24px 4px; }
 .shot { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 18px; }
 .shot:nth-child(2) { transform: translateY(36px); }
-.shot figcaption { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; max-width: 236px; }
+.shot figcaption { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; max-width: 216px; }
 .shot figcaption b { font-size: 16px; font-weight: 800; }
 .shot figcaption span { font-size: 14px; color: var(--s-muted); }
 
@@ -360,7 +341,7 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
 .repo-cta p b { color: #fff; }
 .repo-cta .btn { flex: none; }
 
-.faq { display: grid; gap: 8px; }
+.faq { display: grid; gap: 8px; margin-bottom: 96px; }
 .faq details { padding: 0 22px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius); }
 .faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; cursor: pointer; list-style: none; font-size: 18px; font-weight: 800; }
 .faq summary::-webkit-details-marker { display: none; }
@@ -368,26 +349,9 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
 .faq details[open] summary svg { transform: rotate(45deg); }
 .faq p { margin: -6px 0 22px; color: #bdbdbd; font-size: 16px; line-height: 1.6; max-width: 720px; }
 
-.final { margin-top: 110px; padding: 0 0 100px; }
-.final-card {
-  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px;
-  padding: 32px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius);
-  background-image: radial-gradient(circle at 0% 0%, rgba(255, 255, 255, 0.06), transparent 45%);
-}
-.app-icon { width: 104px; height: 104px; border-radius: 22px; display: block; }
-.final h2 { margin: 0; font-size: clamp(36px, 4.6vw, 56px); }
-.mk { font-family: var(--s-marker); font-weight: 400; letter-spacing: 0; }
-.fc-text p { margin: 8px 0 0; color: #cfcfcf; font-size: 16px; line-height: 1.5; }
-.fc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
-.fc-chips span { padding: 6px 10px; font-size: 13px; font-weight: 700; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); }
-.fc-btns { display: flex; flex-direction: column; gap: 8px; width: 220px; }
-.fc-btns .btn { width: 100%; }
 
 /* ── responsive ── */
 @media (max-width: 960px) {
-  .final-card { grid-template-columns: 1fr; justify-items: center; text-align: center; padding: 28px 20px; gap: 20px; }
-  .fc-chips { justify-content: center; }
-  .fc-btns { width: 100%; max-width: 360px; }
 
   .hero { padding: 12px 0 40px; }
   .wall-in { width: 220%; grid-template-columns: repeat(7, 1fr); gap: 10px; }
@@ -419,10 +383,15 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
   /* Download APK · How it works side by side */
   .ctas { width: 100%; flex-direction: row; flex-wrap: nowrap; gap: 8px; }
   .ctas .btn { flex: 1 1 0; min-width: 0; }
-  .hero-phone { --pw: 196px !important; }
-  .fc-btns .btn { width: 100%; }
-  .notif { width: 236px; transform: translateX(-74%) scale(0.85); top: 62%; }
-  @keyframes float { 50% { transform: translateX(-74%) scale(0.85) translateY(-6px); } }
+  .hero-phone { --pw: 150px !important; }
+  .shot-phone { --pw: 160px !important; }
+  .shot figcaption { max-width: 170px; }
+  .shots { gap: 18px; }
+  .lead .long { display: none; }
+  .lead .short { display: inline; }
+  .lead { font-size: 15.5px; }
+  .notif { width: 236px; transform: translateX(-66%) scale(0.68); top: 60%; }
+  @keyframes float { 50% { transform: translateX(-66%) scale(0.68) translateY(-5px); } }
   .bento { grid-template-columns: 1fr; }
   .feat.big { grid-column: auto; }
   .feat { padding: 20px 18px; display: grid; grid-template-columns: 40px 1fr; column-gap: 16px; }

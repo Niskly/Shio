@@ -1,4 +1,5 @@
 import process from 'node:process'
+import { fileURLToPath, URL } from 'node:url'
 import { defineConfig, loadEnv } from 'vitepress'
 import headConfig from './config/headConfig'
 import markdownConfig from './config/markdownConfig'
@@ -13,7 +14,8 @@ export default defineConfig({
   outDir: '../dist',
   cleanUrls: true,
   lastUpdated: false,
-  appearance: 'force-dark',
+  // dark by default; the navbar button flips to light (stored by VitePress)
+  appearance: 'dark',
   title,
   titleTemplate: ':title · Shio',
   description,
@@ -21,6 +23,12 @@ export default defineConfig({
   head: headConfig,
   markdown: markdownConfig,
   themeConfig,
+  vite: {
+    resolve: {
+      // the theme switch = our moon / sun button (navbar + mobile menu)
+      alias: [{ find: /^.*\/VPSwitchAppearance\.vue$/, replacement: fileURLToPath(new URL('./theme/components/ThemeButton.vue', import.meta.url)) }],
+    },
+  },
   transformHead: ({ pageData }) => {
     const url = `${hostname}/${pageData.relativePath.replace(/((^|\/)index)?\.md$/, '$2')}`
     const t = pageData.frontmatter.title ? `${pageData.frontmatter.title} · Shio` : 'Shio'

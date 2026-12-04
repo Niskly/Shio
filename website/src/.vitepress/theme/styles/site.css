@@ -145,3 +145,21 @@ button, a, summary { -webkit-touch-callout: none; }
 /* the second (backspace) clear button does the same thing: hide it */
 .VPLocalSearchBox .search-actions .clear-button { display: none !important; }
 .VPLocalSearchBox .search-icon { color: var(--s-muted) !important; }
+
+/* ── navbar: Guides · Repos · Download · theme · GitHub, from tablet width up ── */
+@media (min-width: 768px) {
+  .VPNavBarAppearance { display: flex !important; align-items: center; margin-left: 8px; }
+  .VPNavBarSocialLinks { display: flex !important; margin-left: 0 !important; }
+  .VPNavBarExtra { display: none !important; }
+  .VPNavBar .divider-line, .VPNavBarAppearance::before, .VPNavBarSocialLinks::before { display: none !important; }
+}
+.VPNavScreenAppearance { background: var(--s-panel) !important; border-radius: var(--s-radius) !important; }
+.VPNavScreenAppearance .text { color: #fff !important; font-weight: 600; }
+
+/* ── light theme = the dark site inverted (white ↔ black); photos and covers turned back ── */
+html:not(.dark) { filter: invert(1); background: #000; }
+html:not(.dark) img:not([src*="shio-white"]),
+html:not(.dark) video,
+html:not(.dark) .blur-src { filter: invert(1); }
+/* the blurred cover behind the mock series page keeps its own blur */
+html:not(.dark) .bd { filter: invert(1) blur(calc(4 * var(--dp))) !important; }

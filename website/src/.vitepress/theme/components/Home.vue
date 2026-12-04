@@ -24,7 +24,14 @@ function stop() { if (timer) clearInterval(timer) }
 onMounted(() => { if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) start() })
 onBeforeUnmount(stop)
 
-const notifCover = (covers as any).manga[0].cover
+// the fake push follows the mode on the phone: manga Chainsaw Man, anime One Piece, novel Re:Zero
+const CV = covers as Record<string, { title: string, cover: string }[]>
+const notifs = {
+  manga: { title: CV.manga[0].title, cover: CV.manga[0].cover, line: 'Chapter 190 is out' },
+  anime: { title: 'One Piece', cover: CV.anime[7].cover, line: 'Episode 1155 is out' },
+  novel: { title: 'Re:Zero', cover: CV.novel[3].cover, line: 'Chapter 142 is out' },
+} as const
+const notif = computed(() => notifs[mode.value.k])
 
 const stats = [
   { n: '3', t: 'modes in one app' },
@@ -89,13 +96,17 @@ const faq = [
 
         <div class="stage">
           <div class="notif" aria-hidden="true">
-            <img class="ic" src="/img/app-icon.png" alt="">
-            <div class="nt">
-              <span class="app">Shio</span>
-              <b>{{ (covers as any).manga[0].title }}</b>
-              <span>Chapter 190 is out</span>
-            </div>
-            <img class="nc" :src="notifCover" alt="">
+            <img class="ic" src="/img/app-square.png" alt="">
+            <Transition name="nfade" mode="out-in">
+              <div :key="mode.k" class="nbody">
+                <div class="nt">
+                  <span class="app">Shio</span>
+                  <b>{{ notif.title }}</b>
+                  <span>{{ notif.line }}</span>
+                </div>
+                <img class="nc" :src="notif.cover" alt="">
+              </div>
+            </Transition>
           </div>
           <Phone :width="272" class="hero-phone">
             <Transition name="screen">
@@ -188,13 +199,22 @@ const faq = [
 
     <!-- ───── final cta ───── -->
     <section class="final">
-      <div class="wrap final-in">
-        <img src="/img/app-icon.png" alt="" class="app-icon" width="88" height="88">
-        <h2>Get <span class="mk">Shio</span></h2>
-        <p>Version {{ rel.version }} · Android {{ rel.minAndroid }}+</p>
-        <div class="ctas center">
-          <a class="btn primary" :href="APK_URL" download>Download APK</a>
-          <a class="btn ghost" href="/docs/download">What's new</a>
+      <div class="wrap">
+        <div class="final-card">
+          <img src="/img/app-square.png" alt="" class="app-icon" width="104" height="104">
+          <div class="fc-text">
+            <h2>Get <span class="mk">Shio</span></h2>
+            <p>Manga, anime and novels in one app. Free, no ads, updates itself.</p>
+            <div class="fc-chips">
+              <span>v{{ rel.version }}</span>
+              <span>Android {{ rel.minAndroid }}+</span>
+              <span v-if="rel.sizeMb">{{ rel.sizeMb }} MB</span>
+            </div>
+          </div>
+          <div class="fc-btns">
+            <a class="btn primary" :href="APK_URL" download>Download APK</a>
+            <a class="btn ghost" href="/docs/download">What's new</a>
+          </div>
         </div>
       </div>
     </section>
@@ -263,7 +283,10 @@ h1 {
   animation: float 6s ease-in-out infinite;
 }
 @keyframes float { 50% { transform: translateX(-108%) translateY(-8px); } }
-.notif .ic { flex: none; width: 36px; height: 36px; border-radius: 8px; display: block; }
+.notif .ic { flex: none; width: 38px; height: 38px; border-radius: 8px; display: block; }
+.nbody { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; }
+.nfade-enter-active, .nfade-leave-active { transition: opacity 0.25s ease; }
+.nfade-enter-from, .nfade-leave-to { opacity: 0; }
 .nt { display: flex; flex-direction: column; min-width: 0; flex: 1; font-size: 12px; line-height: 1.3; }
 .nt .app { color: var(--s-muted); font-weight: 600; font-size: 11px; }
 .nt b { font-size: 13.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -322,15 +345,27 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
 .faq details[open] summary svg { transform: rotate(45deg); }
 .faq p { margin: -6px 0 22px; color: #bdbdbd; font-size: 16px; line-height: 1.6; max-width: 720px; }
 
-.final { margin-top: 110px; padding: 90px 0 100px; background: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.07), transparent 55%); }
-.final-in { display: flex; flex-direction: column; align-items: center; text-align: center; }
-.app-icon { width: 88px; height: 88px; border-radius: 24px; }
-.final h2 { margin-top: 24px; font-size: clamp(40px, 6vw, 72px); }
+.final { margin-top: 110px; padding: 0 0 100px; }
+.final-card {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 28px;
+  padding: 32px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius);
+  background-image: radial-gradient(circle at 0% 0%, rgba(255, 255, 255, 0.06), transparent 45%);
+}
+.app-icon { width: 104px; height: 104px; border-radius: 22px; display: block; }
+.final h2 { margin: 0; font-size: clamp(36px, 4.6vw, 56px); }
 .mk { font-family: var(--s-marker); font-weight: 400; letter-spacing: 0; }
-.final p { margin: 10px 0 0; color: var(--s-muted); font-weight: 600; }
+.fc-text p { margin: 8px 0 0; color: #cfcfcf; font-size: 16px; line-height: 1.5; }
+.fc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.fc-chips span { padding: 6px 10px; font-size: 13px; font-weight: 700; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); }
+.fc-btns { display: flex; flex-direction: column; gap: 8px; width: 220px; }
+.fc-btns .btn { width: 100%; }
 
 /* ── responsive ── */
 @media (max-width: 960px) {
+  .final-card { grid-template-columns: 1fr; justify-items: center; text-align: center; padding: 28px 20px; gap: 20px; }
+  .fc-chips { justify-content: center; }
+  .fc-btns { width: 100%; max-width: 360px; }
+
   .hero { padding: 12px 0 40px; }
   .hero-grid { grid-template-columns: 1fr; gap: 36px; }
   .stage { order: -1; }

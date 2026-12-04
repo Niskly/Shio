@@ -18,7 +18,7 @@ export default defineConfig({
   // dark by default; the navbar button flips to light (stored by VitePress)
   appearance: 'dark',
   title,
-  titleTemplate: ':title · Shio',
+  titleTemplate: ':title | Shio',
   description,
   sitemap: { hostname },
   head: headConfig,
@@ -37,7 +37,7 @@ export default defineConfig({
   },
   transformHead: ({ pageData }) => {
     const url = `${hostname}/${pageData.relativePath.replace(/((^|\/)index)?\.md$/, '$2')}`
-    const t = pageData.frontmatter.title ? `${pageData.frontmatter.title} · Shio` : 'Shio'
+    const t = pageData.frontmatter.title ? `${pageData.frontmatter.title} | Shio` : 'Shio'
     const d = pageData.frontmatter.description || description
     return [
       ['link', { rel: 'canonical', href: url }],

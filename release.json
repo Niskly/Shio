@@ -1,10 +1,12 @@
 {
-  "version": "1.44.0",
-  "versionCode": 217,
+  "version": "1.44.1",
+  "versionCode": 218,
   "date": "2026-12-04",
   "min_android": "8.0",
   "notes": [
-    "Mode button: black letter on white accents, white letter with outline on the rest"
+    "Tablets and Chromebooks: side rail and two-pane series page",
+    "Novel reader: end of chapter lined up like the manga reader",
+    "Mode button: black letter on white accents"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

@@ -72,9 +72,7 @@ const faq = [
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="copy">
-          <span class="eyebrow"><i class="dot" />Free for Android · v{{ rel.version }}</span>
           <h1>
-            One app.<br>
             <span class="rot">
               <Transition name="word" mode="out-in">
                 <span :key="mode.k" class="w"><span class="verb">{{ mode.verb }}</span> <em>{{ mode.word }}</em>.</span>
@@ -389,9 +387,12 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
 }
 @media (max-width: 600px) {
   .wrap { padding: 0 18px; }
-  .btn { height: 50px; padding: 0 20px; width: 100%; }
-  .ctas { width: 100%; flex-direction: column; }
-  .hero-phone { --pw: 248px !important; }
+  .btn { height: 50px; padding: 0 16px; }
+  /* Download APK · How it works side by side */
+  .ctas { width: 100%; flex-direction: row; flex-wrap: nowrap; gap: 8px; }
+  .ctas .btn { flex: 1 1 0; min-width: 0; }
+  .hero-phone { --pw: 196px !important; }
+  .fc-btns .btn { width: 100%; }
   .notif { width: 236px; transform: translateX(-74%) scale(0.85); top: 62%; }
   @keyframes float { 50% { transform: translateX(-74%) scale(0.85) translateY(-6px); } }
   .bento { grid-template-columns: 1fr; }

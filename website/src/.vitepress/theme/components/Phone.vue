@@ -4,7 +4,7 @@ withDefaults(defineProps<{ width?: number, time?: string }>(), { width: 270, tim
 </script>
 
 <template>
-  <div class="phone" :style="{ '--pw': `${width}px` }">
+  <div class="phone" :style="{ '--pw-prop': `${width}px` }">
     <span class="btn vol" aria-hidden="true" />
     <span class="btn pow" aria-hidden="true" />
     <div class="screen">
@@ -25,7 +25,7 @@ withDefaults(defineProps<{ width?: number, time?: string }>(), { width: 270, tim
 
 <style scoped>
 .phone {
-  --pw: 270px;
+  --pw: var(--pw-prop, 270px);
   position: relative;
   width: var(--pw);
   aspect-ratio: 9 / 19.5;

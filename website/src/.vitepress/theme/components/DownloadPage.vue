@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import RepoList from './RepoList.vue'
 import { APK_URL, useRelease } from './useRelease'
 
 const rel = useRelease()
@@ -56,12 +55,6 @@ const steps = [
           </ol>
           <p class="help">Stuck? See <a href="/docs/install">Install and update</a> or <a href="/docs/troubleshooting">Troubleshooting</a>.</p>
         </section>
-
-        <section class="repos-sec">
-          <h2>Extension repos</h2>
-          <p class="sub">The main repos are already in Shio. Tap <b>Add</b> on your phone for more.</p>
-          <RepoList />
-        </section>
       </div>
     </div>
   </div>
@@ -83,7 +76,7 @@ const steps = [
 .btn { display: flex; align-items: center; justify-content: center; width: 100%; padding: 12px 22px; border-radius: var(--s-radius); background: #fff; color: #000 !important; border: 1px solid #fff; font-size: 15px; font-weight: 800; text-decoration: none !important; white-space: nowrap; }
 .btn:hover { background: #e6e6e6; border-color: #e6e6e6; }
 h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; font-size: 22px; font-weight: 900; letter-spacing: -0.02em; }
-.notes, .steps, .repos-sec { margin-top: 40px; }
+.notes, .steps { margin-top: 40px; }
 .sub { margin: -6px 0 0 !important; color: var(--s-muted); font-size: 14.5px; }
 .sub b { color: #fff; }
 .notes ul { list-style: none; margin: 0; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; background: var(--s-panel); border-radius: var(--s-radius); }

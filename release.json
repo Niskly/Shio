@@ -1,14 +1,16 @@
 {
-  "version": "1.43.31",
-  "versionCode": 212,
+  "version": "1.43.32",
+  "versionCode": 213,
   "date": "2026-12-04",
   "min_android": "8.0",
   "notes": [
+    "Select text anywhere → Shio to search it",
+    "Open Comick, AniList, MAL and MangaDex links in Shio",
     "Reader: double tap and pinch to zoom",
-    "Slimmer search widget without the logo",
+    "Slimmer search widget",
     "New widget previews",
     "Notification icon like the app icon",
-    "Sync now shows its countdown",
+    "Sync now countdown",
     "New Edit profile page",
     "Notifications refresh shows a full loader"
   ],

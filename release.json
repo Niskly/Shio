@@ -1,10 +1,11 @@
 {
-  "version": "1.46.0",
-  "versionCode": 220,
-  "date": "2026-12-04",
+  "version": "1.47.0",
+  "versionCode": 221,
+  "date": "2026-12-05",
   "min_android": "8.0",
   "notes": [
-    "Tv cast to anime videoplayer",
+    "Profile fixes",
+    "Tv cast",
     "Welcome: new Permissions step with Enable buttons (notifications, run in background, install updates)",
     "Tablets and Chromebooks: side rail instead of the bottom bar",
     "Tablets and Chromebooks: manga, anime and novel series pages split into info and chapters / episodes",

@@ -1,10 +1,16 @@
 {
-  "version": "1.43.30",
-  "versionCode": 211,
+  "version": "1.43.31",
+  "versionCode": 212,
   "date": "2026-12-04",
   "min_android": "8.0",
   "notes": [
-    "Notification icon looks like the app icon"
+    "Reader: double tap and pinch to zoom",
+    "Slimmer search widget without the logo",
+    "New widget previews",
+    "Notification icon like the app icon",
+    "Sync now shows its countdown",
+    "New Edit profile page",
+    "Notifications refresh shows a full loader"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

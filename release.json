@@ -1,17 +1,10 @@
 {
-  "version": "1.43.26",
-  "versionCode": 207,
-  "date": "2026-12-03",
+  "version": "1.43.30",
+  "versionCode": 211,
+  "date": "2026-12-04",
   "min_android": "8.0",
   "notes": [
-    "MangaBaka links far more series, no more rate limits",
-    "Sync now: 5 min cooldown with timer",
-    "Notifications: one loader for pull or refresh",
-    "Clearer connection descriptions",
-    "Covers back on notifications",
-    "Sync now merges both ways (Comick, AniList, MangaBaka)",
-    "Smooth pull to refresh on every page",
-    "Novels now use MangaBaka"
+    "Notification icon looks like the app icon"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

@@ -1,11 +1,11 @@
 {
-  "version": "1.43.34",
-  "versionCode": 215,
+  "version": "1.43.35",
+  "versionCode": 216,
   "date": "2026-12-04",
   "min_android": "8.0",
   "notes": [
-    "Notification icon: centred cat head",
-    "Updates come from the renamed Shio repo"
+    "Notification buttons: Read / Watch and Mute",
+    "Update notification: Later and Download"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

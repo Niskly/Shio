@@ -8,15 +8,7 @@ withDefaults(defineProps<{ width?: number, time?: string }>(), { width: 270, tim
     <span class="btn vol" aria-hidden="true" />
     <span class="btn pow" aria-hidden="true" />
     <div class="screen">
-      <div class="status">
-        <span class="time">{{ time }}</span>
-        <span class="hole" aria-hidden="true" />
-        <span class="icons" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M2 22h20V2z" /></svg>
-          <svg viewBox="0 0 24 24"><path d="M12 21 0 8.5C3.2 5.4 7.4 3.5 12 3.5s8.8 1.9 12 5z" /></svg>
-          <svg class="bat" viewBox="0 0 26 14"><rect x=".5" y=".5" width="22" height="13" rx="3" fill="none" stroke="currentColor" /><rect x="2.5" y="2.5" width="15" height="9" rx="1.5" /><rect x="23.5" y="4.5" width="2" height="5" rx="1" /></svg>
-        </span>
-      </div>
+      <div class="status"><span class="hole" aria-hidden="true" /></div>
       <div class="content"><slot /></div>
       <div class="gesture" aria-hidden="true" />
     </div>

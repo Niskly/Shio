@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import AppBrowse from './AppBrowse.vue'
 import AppHome from './AppHome.vue'
 import AppReader from './AppReader.vue'
 import AppSeries from './AppSeries.vue'
@@ -61,6 +62,7 @@ const features = [
 
 const shots = [
   { k: 'home', t: 'Home', d: 'History, trending and top rated at a glance.' },
+  { k: 'browse', t: 'Browse', d: 'Search, filters and sort across everything.' },
   { k: 'series', t: 'Every source, one page', d: 'Chapters from all your sources, merged and sorted.' },
   { k: 'reader', t: 'Reader', d: 'Paged or long strip, zoom, progress that syncs.' },
 ]
@@ -171,6 +173,7 @@ const faq = [
         <figure v-for="s in shots" :key="s.k" class="shot">
           <Phone :width="216" class="shot-phone">
             <AppHome v-if="s.k === 'home'" mode="manga" />
+            <AppBrowse v-else-if="s.k === 'browse'" />
             <AppSeries v-else-if="s.k === 'series'" />
             <AppReader v-else />
           </Phone>
@@ -326,9 +329,9 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 .chips span { padding: 6px 12px; font-size: 13px; font-weight: 700; background: #000; border: 1px solid #000; border-radius: var(--s-radius); }
 
-.shots { display: flex; justify-content: center; gap: 56px; padding: 8px 24px 4px; }
+.shots { display: flex; justify-content: center; gap: 40px; padding: 8px 24px 4px; }
 .shot { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 18px; }
-.shot:nth-child(2) { transform: translateY(36px); }
+.shot:nth-child(even) { transform: translateY(36px); }
 .shot figcaption { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; max-width: 216px; }
 .shot figcaption b { font-size: 16px; font-weight: 800; }
 .shot figcaption span { font-size: 14px; color: var(--s-muted); }
@@ -372,7 +375,7 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
   .feat.wide { grid-column: auto; }
   .shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; gap: 28px; padding-bottom: 20px; }
   .shot { scroll-snap-align: center; }
-  .shot:nth-child(2) { transform: none; }
+  .shot:nth-child(even) { transform: none; }
   .repo-cta { flex-direction: column; align-items: flex-start; padding: 28px; }
   .block { padding-top: 72px; }
   .more { position: static; margin-top: 14px; }

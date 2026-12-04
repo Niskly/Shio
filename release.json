@@ -1,10 +1,11 @@
 {
-  "version": "1.43.33",
-  "versionCode": 214,
+  "version": "1.43.34",
+  "versionCode": 215,
   "date": "2026-12-04",
   "min_android": "8.0",
   "notes": [
-    "Notification icon stays in the corner like the app icon"
+    "Notification icon: centred cat head",
+    "Updates come from the renamed Shio repo"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

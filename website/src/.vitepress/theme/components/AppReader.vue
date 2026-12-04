@@ -30,7 +30,7 @@ const page = C.manga[3]
 </template>
 
 <style scoped>
-.app { position: absolute; inset: 0; margin-top: calc(var(--pw) * -0.11); background: #000; color: #fff; overflow: hidden; --d: var(--dp); }
+.app { position: absolute; inset: 0; margin-top: calc(var(--pw) * -0.11); background: #000; color: #fff; overflow: hidden; --d: var(--dp); line-height: 1.25; }
 .page { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); width: 100%; height: auto; }
 .top, .bottom { position: absolute; left: 0; right: 0; background: #0e0e0e; }
 .top { top: 0; padding-top: calc(var(--pw) * 0.11); }

@@ -69,7 +69,7 @@ const chapters = [
 </template>
 
 <style scoped>
-.app { position: absolute; inset: 0; margin-top: calc(var(--pw) * -0.11); background: #000; color: #fff; overflow: hidden; --d: var(--dp); }
+.app { position: absolute; inset: 0; margin-top: calc(var(--pw) * -0.11); background: #000; color: #fff; overflow: hidden; --d: var(--dp); line-height: 1.25; }
 .head { position: relative; padding-bottom: calc(4 * var(--d)); }
 .bd { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(calc(4 * var(--d))); opacity: 0.2; }
 .head::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.55) 60%, #000); }
@@ -94,8 +94,9 @@ const chapters = [
 .desc p { margin: 0; font-size: calc(14 * var(--d)); line-height: calc(20 * var(--d)); color: #8a8a8a; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .desc::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: calc(24 * var(--d)); background: linear-gradient(to bottom, rgba(0, 0, 0, 0), #000); }
 .desc svg { position: absolute; z-index: 1; left: 50%; bottom: 0; transform: translateX(-50%); width: calc(24 * var(--d)); height: calc(24 * var(--d)); fill: #fff; }
-.tags { display: flex; gap: calc(6 * var(--d)); padding: calc(12 * var(--d)) calc(16 * var(--d)); overflow: hidden; }
-.tags span { flex: none; padding: calc(6 * var(--d)) calc(10 * var(--d)); font-size: calc(12 * var(--d)); font-weight: 500; background: #1a1a1a; border-radius: calc(2 * var(--d)); }
+.tags { display: flex; align-items: flex-start; gap: calc(6 * var(--d)); padding: calc(12 * var(--d)) calc(16 * var(--d)); overflow: hidden; }
+/* app Tag: labelMedium (12 sp / 16 sp line) + 10×6 dp padding */
+.tags span { flex: none; padding: calc(6 * var(--d)) calc(10 * var(--d)); font-size: calc(12 * var(--d)); line-height: calc(16 * var(--d)); font-weight: 500; white-space: nowrap; background: #1a1a1a; border-radius: calc(2 * var(--d)); }
 
 .srcs { display: flex; align-items: center; gap: calc(12 * var(--d)); height: calc(48 * var(--d)); padding: 0 calc(16 * var(--d)); }
 .srcs b { flex: 1; font-size: calc(16 * var(--d)); font-weight: 700; }

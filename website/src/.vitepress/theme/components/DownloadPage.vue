@@ -1,13 +1,12 @@
 <script setup lang="ts">
-import { ref } from 'vue'
 import { I } from './icons'
-import { APK_URL, prettyDate, REPO_URL, useRelease } from './useRelease'
+import { APK_URL, useRelease } from './useRelease'
 
 const rel = useRelease()
-const copied = ref(false)
-async function copyLink() {
-  try { await navigator.clipboard.writeText(APK_URL); copied.value = true; setTimeout(() => (copied.value = false), 1600) }
-  catch {}
+/** 12/04/26 like the webapp */
+function shortDate(d: string) {
+  const t = new Date(`${d}T12:00:00Z`)
+  return Number.isNaN(t.getTime()) ? d : t.toLocaleDateString('en-US', { month: '2-digit', day: '2-digit', year: '2-digit' })
 }
 const steps = [
   { t: 'Download the APK', d: 'Tap the button. Your browser saves shio.apk to Downloads.' },
@@ -23,25 +22,20 @@ const steps = [
         <h1 class="t">Get <span class="mk">Shio</span> for Android</h1>
         <p class="lead">One APK, about {{ rel.sizeMb ?? 35 }} MB. After this, Shio updates itself: it checks on launch and shows what's new.</p>
 
+        <!-- = shios.me /downloads card: icon · name + requirement · chips row over the button -->
         <div class="card">
-          <div class="top">
-            <img src="/img/app-icon.png" alt="" width="64" height="64">
-            <div>
-              <b>Shio {{ rel.version }}</b>
-              <span>Released {{ prettyDate(rel.date) || 'recently' }}</span>
+          <img class="icon" src="/img/app-icon.png" alt="" width="72" height="72">
+          <div class="info">
+            <b>Shio for Android</b>
+            <span>Requires Android {{ rel.minAndroid }} or higher.</span>
+          </div>
+          <div class="side">
+            <div class="chips">
+              <span>v{{ rel.version }}</span>
+              <span v-if="rel.date">{{ shortDate(rel.date) }}</span>
+              <span v-if="rel.sizeMb">{{ rel.sizeMb }} MB</span>
             </div>
-          </div>
-          <div class="facts">
-            <span><i>Android</i>{{ rel.minAndroid }}+</span>
-            <span v-if="rel.sizeMb"><i>Size</i>{{ rel.sizeMb }} MB</span>
-            <span><i>Build</i>{{ rel.versionCode }}</span>
-          </div>
-          <a class="btn primary" :href="APK_URL" download>Download APK</a>
-          <div class="alt">
-            <button @click="copyLink">
-              {{ copied ? 'Link copied' : 'Copy link' }}
-            </button>
-            <a :href="REPO_URL" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" :href="APK_URL" download>Download APK</a>
           </div>
         </div>
 
@@ -72,23 +66,16 @@ const steps = [
 .t { margin: 0 0 12px !important; font-size: 40px !important; font-weight: 900; letter-spacing: -0.035em; line-height: 1.05; }
 .mk { font-family: var(--s-marker); font-weight: 400; letter-spacing: 0; }
 .lead { color: #cfcfcf; font-size: 16.5px; line-height: 1.6; margin: 0; }
-.card { margin-top: 24px; padding: 22px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius); }
-.top { display: flex; gap: 16px; align-items: center; }
-.top img { border-radius: 16px; margin: 0; }
-.top div { display: flex; flex-direction: column; gap: 2px; }
-.top b { font-size: 22px; font-weight: 900; letter-spacing: -0.02em; }
-.top span { color: var(--s-muted); font-weight: 600; font-size: 14px; }
-.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
-.facts span { display: inline-flex; gap: 8px; padding: 7px 12px; font-size: 14px; font-weight: 800; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); }
-.facts i { font-style: normal; color: var(--s-muted); font-weight: 600; }
-.btn { display: flex; align-items: center; justify-content: center; gap: 10px; height: 54px; width: 100%; border-radius: var(--s-radius); font-weight: 800; font-size: 16px; text-decoration: none !important; }
-.btn svg { width: 22px; height: 22px; fill: currentColor; }
-.btn.primary { background: #fff; color: #000 !important; border: 1px solid #fff; }
-.btn.primary:hover { background: #e6e6e6; border-color: #e6e6e6; }
-.alt { display: flex; gap: 8px; margin-top: 8px; }
-.alt > * { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; font-size: 14px; font-weight: 700; color: #fff !important; text-decoration: none !important; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); }
-.alt > *:hover { background: #262626; border-color: #262626; }
-.alt svg { width: 18px; height: 18px; fill: currentColor; }
+.card { display: flex; align-items: center; gap: 18px; margin-top: 24px; padding: 18px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius); }
+.icon { width: 72px; height: 72px; flex: none; margin: 0 !important; border-radius: 50%; }
+.info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.info b { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; }
+.info span { font-size: 13px; font-weight: 500; color: #fff; }
+.side { width: 260px; flex: none; display: flex; flex-direction: column; gap: 8px; }
+.chips { display: flex; gap: 6px; }
+.chips span { flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; padding: 6px 8px; font-size: 12.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); }
+.btn { display: flex; align-items: center; justify-content: center; width: 100%; padding: 12px 22px; border-radius: var(--s-radius); background: #fff; color: #000 !important; border: 1px solid #fff; font-size: 15px; font-weight: 800; text-decoration: none !important; white-space: nowrap; }
+.btn:hover { background: #e6e6e6; border-color: #e6e6e6; }
 h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; font-size: 22px; font-weight: 900; letter-spacing: -0.02em; }
 .notes, .steps { margin-top: 40px; }
 .notes ul { list-style: none; margin: 0; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; background: var(--s-panel); border-radius: var(--s-radius); }
@@ -100,5 +87,5 @@ h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; f
 .steps b { font-size: 16px; font-weight: 800; }
 .steps p { margin: 4px 0 0; color: #bdbdbd; font-size: 15px; line-height: 1.55; }
 .help { margin-top: 16px; color: var(--s-muted); font-size: 14px; }
-@media (max-width: 600px) { .card { padding: 18px; } .t { font-size: 32px !important; } }
+@media (max-width: 640px) { .card { flex-wrap: wrap; gap: 14px; padding: 16px; } .icon { width: 60px; height: 60px; } .side { width: 100%; } .t { font-size: 32px !important; } }
 </style>

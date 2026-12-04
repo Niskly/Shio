@@ -78,7 +78,7 @@ const letter = computed(() => title.value[0])
 </template>
 
 <style scoped>
-.app { position: absolute; inset: 0; display: flex; flex-direction: column; background: #000; color: #fff; --d: var(--dp); }
+.app { position: absolute; inset: 0; display: flex; flex-direction: column; background: #000; color: #fff; --d: var(--dp); line-height: 1.25; }
 
 .bar { flex: none; display: flex; align-items: center; height: calc(56 * var(--d)); padding: 0 calc(12 * var(--d)) 0 calc(16 * var(--d)); }
 .title { flex: 1; font-size: calc(22 * var(--d)); font-weight: 700; letter-spacing: -0.01em; }

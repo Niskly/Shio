@@ -1,7 +1,8 @@
 import { onMounted, reactive } from 'vue'
 import { data } from '../data/release.data'
 
-export const APK_URL = 'https://github.com/Niskly/Shio/raw/main/shio.apk'
+/** served by the site itself (copied at build), so <a download> saves it instead of opening GitHub */
+export const APK_URL = '/shio.apk'
 export const REPO_URL = 'https://github.com/Niskly/Shio'
 const LIVE = 'https://raw.githubusercontent.com/Niskly/Shio/main/release.json'
 

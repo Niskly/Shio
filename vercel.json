@@ -2,5 +2,24 @@
   "installCommand": "corepack enable && corepack prepare pnpm@11.25.0 --activate && cd website && pnpm install --no-frozen-lockfile",
   "buildCommand": "cd website && pnpm build",
   "outputDirectory": "website/dist",
-  "framework": null
+  "framework": null,
+  "headers": [
+    {
+      "source": "/shio.apk",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/vnd.android.package-archive"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"shio.apk\""
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300"
+        }
+      ]
+    }
+  ]
 }

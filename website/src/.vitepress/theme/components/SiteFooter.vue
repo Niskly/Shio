@@ -14,9 +14,9 @@ const cols = [
   <footer class="foot">
     <div class="in">
       <div class="brand">
-        <a href="/" class="logo"><img src="/img/shio-white.png" alt="" width="26" height="26"><span>Shio</span></a>
+        <a href="/" class="logo">Shio</a>
         <p>Manga, anime and light novels on Android. Free, no ads.</p>
-        <a class="gh" :href="REPO_URL" target="_blank" rel="noopener">GitHub</a>
+        <a class="gh" :href="REPO_URL" target="_blank" rel="noopener" aria-label="Shio on GitHub"><svg viewBox="0 0 24 24"><path :d="I.github" /></svg></a>
       </div>
       <nav v-for="c in cols" :key="c.t" class="col">
         <b>{{ c.t }}</b>
@@ -35,9 +35,10 @@ const cols = [
 .in { max-width: 1160px; margin: 0 auto; padding: 56px 24px 40px; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 32px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-family: var(--s-marker); font-size: 26px; }
 .brand p { margin: 14px 0 18px; color: var(--s-muted); font-size: 14px; max-width: 280px; line-height: 1.6; }
-.gh { display: inline-grid; place-items: center; height: 38px; padding: 0 16px; color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); }
-.gh:hover { background: #262626; border-color: #262626; }
-.gh svg { width: 20px; height: 20px; fill: #fff; }
+/* icon only, like the navbar GitHub link: muted, white on hover, no box */
+.gh { display: inline-grid; place-items: center; width: 24px; height: 24px; color: var(--s-muted); text-decoration: none; }
+.gh:hover { color: #fff; }
+.gh svg { width: 22px; height: 22px; fill: currentColor; }
 .col { display: flex; flex-direction: column; gap: 10px; }
 .col b { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 4px; }
 .col a { color: var(--s-muted); font-size: 14px; font-weight: 600; text-decoration: none; }

@@ -1,16 +1,9 @@
-import type { DefaultTheme } from "vitepress"
+import type { DefaultTheme } from 'vitepress'
 
 const nav: DefaultTheme.NavItem[] = [
-  {
-    text: "Download",
-    link: "/download/",
-    activeMatch: "^/download/",
-  },
-  {
-    text: "Docs",
-    link: "/docs/guides/getting-started",
-    activeMatch: "/docs/",
-  },
+  { text: 'Guides', link: '/docs/', activeMatch: '^/docs/(?!download|repos)' },
+  { text: 'Repos', link: '/docs/repos', activeMatch: '^/docs/repos' },
+  { text: 'Download', link: '/docs/download', activeMatch: '^/docs/download' },
 ]
 
 export default nav

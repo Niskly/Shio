@@ -1,45 +1,49 @@
-import type { DefaultTheme } from "vitepress"
+import type { DefaultTheme } from 'vitepress'
 
 const sidebar: DefaultTheme.SidebarMulti = {
-  "/download/": defaultSidebar(),
-  "/docs/": defaultSidebar(),
-}
-
-function defaultSidebar(): DefaultTheme.SidebarItem[] {
-  return [
+  '/docs/': [
     {
+      text: 'Start',
       items: [
-        { text: "Download", link: "/download/" },
+        { text: 'Download', link: '/docs/download' },
+        { text: 'Getting started', link: '/docs/' },
+        { text: 'Install and update', link: '/docs/install' },
       ],
     },
     {
-      text: "Frequently Asked Questions",
+      text: 'Using Shio',
       items: [
-        { text: "General", link: "/docs/faq/general" },
-        { text: "Library", link: "/docs/faq/library" },
-        { text: "Reader", link: "/docs/faq/reader" },
-        { text: "Downloads", link: "/docs/faq/downloads" },
-        { text: "Storage", link: "/docs/faq/storage" },
+        { text: 'Manga, anime and novels', link: '/docs/modes' },
+        { text: 'Reader', link: '/docs/reader' },
+        { text: 'Anime player', link: '/docs/player' },
+        { text: 'Downloads and the Shio folder', link: '/docs/downloads' },
+        { text: 'Notifications', link: '/docs/notifications' },
+        { text: 'Widgets and shortcuts', link: '/docs/widgets' },
       ],
     },
     {
-      text: "Guides",
+      text: 'Sources',
       items: [
-        { text: "Getting started", link: "/docs/guides/getting-started" },
-        { text: "Tracking", link: "/docs/guides/tracking" },
-        { text: "Backups", link: "/docs/guides/backups" },
-        {
-          text: "Troubleshooting",
-          link: "/docs/guides/troubleshooting/",
-          collapsed: true,
-          items: [
-            { text: "Common issues", link: "/docs/guides/troubleshooting/common-issues" },
-            { text: "Diagnosis", link: "/docs/guides/troubleshooting/diagnosis" },
-          ],
-        },
+        { text: 'Extension repos', link: '/docs/repos' },
+        { text: 'Extensions and repos', link: '/docs/extensions' },
       ],
     },
-  ]
+    {
+      text: 'Your data',
+      items: [
+        { text: 'Account and sync', link: '/docs/sync' },
+        { text: 'Backups and import', link: '/docs/backups' },
+        { text: 'Profiles and app lock', link: '/docs/profiles' },
+      ],
+    },
+    {
+      text: 'Help',
+      items: [
+        { text: 'FAQ', link: '/docs/faq' },
+        { text: 'Troubleshooting', link: '/docs/troubleshooting' },
+      ],
+    },
+  ],
 }
 
 export default sidebar

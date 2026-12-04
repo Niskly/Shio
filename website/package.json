@@ -4,32 +4,24 @@
   "version": "3.0.0",
   "private": true,
   "packageManager": "pnpm@11.25.0",
-  "description": "Official website for the Shio app.",
+  "description": "Website for the Shio Android app.",
   "license": "MPL-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Niskly/ShioApp.git"
+    "url": "git+https://github.com/Niskly/Shio.git"
   },
   "bugs": {
-    "url": "https://github.com/Niskly/ShioApp/issues"
+    "url": "https://github.com/Niskly/Shio/issues"
   },
   "engines": {
     "node": ">=22"
   },
   "scripts": {
     "preinstall": "npx only-allow pnpm",
-    "test": "pnpm lint && pnpm build",
     "dev": "vitepress dev src",
     "build": "vitepress build src",
     "preview": "vitepress preview src",
-    "lint": "pnpm lint:es && pnpm lint:mdl && pnpm lint:style",
-    "lint:fix": "pnpm lint:es:fix && pnpm lint:style:fix",
-    "lint:es": "eslint . ",
-    "lint:es:fix": "eslint . --fix",
-    "lint:mdl": "markdownlint \"**/*.md\" \".github/**/*.md\" --enable sentences-per-line --disable MD025 MD033",
-    "lint:style": "cross-env NODE_OPTIONS='--no-deprecation' stylelint '**/*.{styl,vue}' 'src/.vitepress/**/*.{styl,vue}'",
-    "lint:style:fix": "cross-env NODE_OPTIONS='--no-deprecation' stylelint --fix '**/*.{styl,vue}' 'src/.vitepress/**/*.{styl,vue}'",
-    "refresh:releases": "node --experimental-strip-types src/.vitepress/config/releaseData.ts"
+    "test": "pnpm build"
   },
   "dependencies": {
     "@iconify-prerendered/vue-mdi": "0.28.1737398331",

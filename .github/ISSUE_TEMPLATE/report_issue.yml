@@ -1,5 +1,5 @@
-name: 🐞 Website Issue report
-description: Report an issue with the Shio website
+name: 🐞 Bug report
+description: Something broken in the Shio app or website
 labels: [Bug]
 body:
 

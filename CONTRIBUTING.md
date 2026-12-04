@@ -1,93 +1,21 @@
-# Shio Website Contributing Guide
+# Contributing
 
-Before submitting your contribution, please make sure to take a moment and read through the following guidelines:
+Shio is built and maintained by **[Niskly](https://github.com/Niskly)**.
 
-- [Code of Conduct](./CODE_OF_CONDUCT.md)
-- [Development Setup](#development-setup)
-- [Project Structure](#project-structure)
+## Bugs and ideas
 
-## Development Setup
+Open an [issue](https://github.com/Niskly/Shio/issues/new/choose). For app bugs, include:
 
-You will need [Node.js](http://nodejs.org) **version 24+**, and [pnpm](https://pnpm.io/installation) **version 11+**.
+- your Shio version (Settings → About) and Android version,
+- what you did and what happened,
+- the log from Settings → Advanced → **Export logs** if it crashed.
 
-After cloning the repo and entering the the directory, go to the `/website` folder and run:
+## Website
 
-``` bash
-# Installs any dependencies needed.
-$ pnpm install
-```
+The site lives in `website/` (VitePress). Install with `pnpm install` inside it, then use the `dev` script for a local preview and `build` for the static site.
 
-To run the project now, run:
+- Pages: `website/src/` (`index.md`, `docs/`, `privacy/`)
+- Look and components: `website/src/.vitepress/theme/`
+- Menus: `website/src/.vitepress/config/navigation/`
 
-``` bash
-# This command start a local server you can access and edit live.
-$ pnpm dev
-```
-
-### Commonly used PNPM scripts
-
-``` bash
-# This command will generate a static site inside a dist directory in your project.
-$ pnpm build
-```
-
-### GitHub release cache
-
-The build caches GitHub release data locally, so repeated builds do not consume API requests. Refresh it before testing release-related changes:
-
-``` powershell
-# Set GITHUB_TOKEN first to avoid GitHub's unauthenticated API rate limit.
-$env:GITHUB_TOKEN = gh auth token
-pnpm refresh:releases
-```
-
-``` bash
-# Run this command to preview the built files in a local server.
-$ pnpm preview
-```
-
- **Please make sure to have `pnpm test` pass successfully before submitting a PR.** Although the same tests will be run against your PR on the CI server, it is better to have it working locally.
-
-It is also recommended you lint your files before the PR.
-
-## Project Structure
-
-- **`website`**: contains all the website related files.
-  - **`src`**: contains all the markdown files used for the website.
-    - **`.vitepress`**:
-      - **`theme`**: contains custom theme files.
-      - `config.ts`: main configuration file for VitePress.
-    - **`public`**: files to be exposed publicly without any processing.
-  - **[`dist`](https://vitepress.dev/guide/deploy)**: contains built files for distribution.
-    Note this directory is only updated when a release happens or when you run the build command.
-    Changes to this folder will not carry over with Git.
-  - `package.json`: contains information about which plugins are installed in the project.
-
-## Images and Videos guidelines
-
-### Common
-
-- Use the Android Emulator
-
-- Use the default white theme
-
-- Preferably use local source or a self-hosted extension if your media contains series
-
-- Resize to have a width of 648px
-
-### Images
-
-- Use `.webp`
-
-### Videos
-
-- Use `.webm` format
-  - Encode it with our [HandBrake profile](./.github/assets/shio-handbrake-profile.json)
-
-- Remove audio track
-
-## Credits
-
-Thank you to all the people who have already contributed!
-
-[![List of Contributors](https://contrib.rocks/image?repo=Niskly/ShioApp 'List of Contributors')](https://github.com/Niskly/ShioApp/graphs/contributors)
+Please keep to the [Code of Conduct](./CODE_OF_CONDUCT.md).

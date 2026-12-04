@@ -1,0 +1,147 @@
+/* Global look: flat black surfaces, thin #262626 lines, sharp 2px corners, no glow */
+
+html { background: var(--s-bg); }
+body { -webkit-font-smoothing: antialiased; }
+::selection { background: #ffffff; color: #000000; }
+
+/* no blue tap flash / focus ring (keyboard focus still gets a white ring) */
+* { -webkit-tap-highlight-color: transparent; }
+:focus { outline: none; }
+:focus-visible { outline: 2px solid #fff !important; outline-offset: 2px; }
+button, a, summary { -webkit-touch-callout: none; }
+
+/* scrollbars everywhere = the app's sheets: thin, square, no arrows */
+* { scrollbar-width: thin; scrollbar-color: #2e2e2e transparent; }
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2e2e2e; border-radius: 0; }
+::-webkit-scrollbar-thumb:hover { background: #4a4a4a; }
+::-webkit-scrollbar-button, ::-webkit-scrollbar-corner { display: none; background: transparent; }
+
+/* ── navbar ── */
+.VPNav, .VPNavBar, .VPNavBar.has-sidebar .content, .VPNavBar .divider-line { background: var(--s-bg) !important; }
+.VPNavBar { border-bottom: 1px solid var(--s-line); }
+.VPNavBar .divider { display: none; }
+.VPNavBarTitle .title { font-family: var(--s-marker); font-size: 22px; font-weight: 400; letter-spacing: 0.5px; gap: 2px; }
+.VPNavBarTitle .logo { height: 22px; }
+.VPNavBarMenuLink { font-weight: 600 !important; color: var(--s-muted) !important; }
+.VPNavBarMenuLink:hover, .VPNavBarMenuLink.active { color: var(--s-text) !important; }
+@media (min-width: 768px) {
+  .VPNavBarSearch .DocSearch-Button {
+  border-radius: var(--s-radius) !important;
+  background: var(--s-panel) !important;
+  border: 1px solid var(--s-panel) !important;
+  }
+}
+.VPNavScreen { border-top: 1px solid var(--s-line); }
+.VPNavScreenMenuLink { font-weight: 600; border-bottom-color: var(--s-line) !important; }
+.VPSocialLink { color: var(--s-muted) !important; }
+.VPSocialLink:hover { color: var(--s-text) !important; }
+
+/* ── buttons ── */
+.VPButton { border-radius: var(--s-radius) !important; font-weight: 700 !important; }
+
+/* ── sidebar ── */
+.VPSidebar { border-right: 1px solid var(--s-line); }
+.VPSidebarItem.level-0 > .item > .text,
+.VPSidebarItem.level-0 > .item > .link > .text { font-weight: 800; text-transform: uppercase; font-size: 12px; letter-spacing: 0.08em; color: var(--s-text); }
+.VPSidebarItem .link .text { color: var(--s-muted); font-weight: 500; }
+.VPSidebarItem .link:hover .text { color: var(--s-text); }
+.VPSidebarItem.is-active > .item .link > .text { color: var(--s-text) !important; font-weight: 700; }
+.VPSidebarItem.is-active > .item > .indicator { background: var(--s-text) !important; }
+.VPLocalNav { background: var(--s-bg) !important; border-bottom: 1px solid var(--s-line) !important; }
+
+/* ── docs content ── */
+.vp-doc h1 { font-weight: 900; letter-spacing: -0.03em; }
+.vp-doc h2 { font-weight: 800; letter-spacing: -0.02em; border-top: 1px solid var(--s-line); }
+.vp-doc h3 { font-weight: 700; }
+.vp-doc p, .vp-doc li { color: #d6d6d6; }
+.vp-doc strong { color: var(--s-text); }
+.vp-doc a { color: var(--s-text); text-decoration: underline; text-decoration-color: #555; text-underline-offset: 3px; font-weight: 600; }
+.vp-doc a:hover { text-decoration-color: var(--s-text); }
+.vp-doc :not(pre) > code { border-radius: var(--s-radius); color: var(--s-text); background: var(--s-panel2); }
+.vp-doc div[class*='language-'] { border-radius: var(--s-radius); border: 1px solid var(--s-panel); }
+.vp-doc table { display: table; width: 100%; }
+.vp-doc table { border-collapse: separate; border-spacing: 0 4px; }
+.vp-doc tr { background: var(--s-panel) !important; border: 0; }
+.vp-doc th, .vp-doc td { border: 0; }
+.vp-doc th { background: var(--s-panel2) !important; color: var(--s-text); }
+.vp-doc kbd { border-radius: var(--s-radius); background: var(--s-panel2); border: 1px solid var(--s-panel2); padding: 1px 6px; font-size: 0.9em; }
+.vp-doc .custom-block { border-radius: var(--s-radius); border: 1px solid var(--s-panel); background: var(--s-panel); }
+.vp-doc .custom-block .custom-block-title { color: var(--s-text); font-weight: 800; text-transform: uppercase; font-size: 12px; letter-spacing: 0.08em; }
+.vp-doc .custom-block.warning { border-color: #17140a; background: #17140a; }
+.vp-doc .custom-block.danger { border-color: #170a0a; background: #170a0a; }
+.vp-doc .custom-block p { color: #d6d6d6; }
+.vp-doc img { border-radius: var(--s-radius); }
+
+.VPDocAsideOutline .outline-title { text-transform: uppercase; font-weight: 800; letter-spacing: 0.08em; font-size: 12px; }
+.VPDocAsideOutline .outline-link { color: var(--s-muted); }
+.VPDocAsideOutline .outline-link:hover, .VPDocAsideOutline .outline-link.active { color: var(--s-text); }
+.VPDocAsideOutline .outline-marker { background: var(--s-text) !important; }
+.VPDocFooter .pager-link { border-radius: var(--s-radius); border-color: var(--s-panel); background: var(--s-panel); }
+.VPDocFooter .pager-link:hover { border-color: var(--s-panel2); background: var(--s-panel2); }
+.VPDocFooter .pager-link .title { color: var(--s-text); }
+
+/* full-width custom pages (home, download, extensions) */
+.VPPage { padding: 0 !important; }
+@media (min-width: 960px) { .VPContent.is-home, .VPContent:has(.s-page) { padding-top: var(--vp-nav-height) !important; } }
+
+/* simple text pages (extensions, privacy) in the custom page layout */
+.s-narrow { max-width: 860px; margin: 0 auto; padding: 56px 24px 96px; color: #d6d6d6; }
+.s-narrow h1 { margin: 10px 0 14px; color: #fff; font-size: clamp(36px, 5vw, 52px); font-weight: 900; letter-spacing: -0.04em; line-height: 1.05; }
+.s-narrow h2 { margin: 40px 0 10px; color: #fff; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.s-narrow p { font-size: 16px; line-height: 1.7; margin: 0 0 14px; }
+.s-narrow strong { color: #fff; }
+.s-narrow a { color: #fff; font-weight: 700; text-underline-offset: 3px; }
+.s-narrow .custom-block { margin-top: 28px; padding: 16px 18px; border: 1px solid #17140a; background: #17140a; border-radius: var(--s-radius); }
+.s-narrow .custom-block-title { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #fff; }
+.s-narrow .custom-block p { margin: 0; font-size: 15px; }
+.s-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--s-muted); }
+
+/* ── navbar search: wide, centred on every page ── */
+@media (min-width: 768px) {
+  .VPNavBar .wrapper { position: relative; }
+  .VPNavBar .container, .VPNavBar .content, .VPNavBar .content-body { position: static !important; }
+  .VPNavBarSearch { position: absolute !important; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 !important; flex: none !important; z-index: 1; }
+  .VPNavBarSearch .DocSearch-Button { width: min(420px, 36vw) !important; height: 40px; margin: 0 !important; padding: 0 12px !important; justify-content: flex-start; }
+  .DocSearch-Button .DocSearch-Button-Container { flex: 1; }
+  .DocSearch-Button .DocSearch-Button-Placeholder { color: var(--s-muted); font-weight: 500; padding-left: 8px; }
+  .DocSearch-Button .DocSearch-Button-Keys { margin-left: auto; }
+  .DocSearch-Button .DocSearch-Button-Key { border-radius: var(--s-radius) !important; background: var(--s-panel2) !important; border: 1px solid var(--s-panel2) !important; color: var(--s-muted) !important; box-shadow: none !important; }
+  .DocSearch-Button:hover { background: var(--s-panel2) !important; border-color: var(--s-panel2) !important; }
+  .DocSearch-Button .DocSearch-Search-Icon { color: var(--s-muted); }
+}
+
+/* ── search box (local search): borders = surface, no outlines ── */
+.VPLocalSearchBox .backdrop { background: rgba(0, 0, 0, 0.75) !important; }
+.VPLocalSearchBox .shell { background: var(--s-panel) !important; border: 1px solid var(--s-panel) !important; border-radius: var(--s-radius) !important; box-shadow: none !important; }
+.VPLocalSearchBox .search-bar { background: var(--s-panel2) !important; border: 1px solid var(--s-panel2) !important; border-radius: var(--s-radius) !important; }
+.VPLocalSearchBox .search-bar:focus-within { border-color: var(--s-panel2) !important; }
+.VPLocalSearchBox .search-input,
+.VPLocalSearchBox input { outline: none !important; box-shadow: none !important; border: 0 !important; background: transparent !important; color: #fff; }
+.VPLocalSearchBox input:focus, .VPLocalSearchBox input:focus-visible { outline: none !important; }
+.VPLocalSearchBox .search-icon, .VPLocalSearchBox .search-actions button { color: var(--s-muted) !important; }
+.VPLocalSearchBox .search-actions button:hover { color: #fff !important; }
+.VPLocalSearchBox .results { gap: 4px; }
+.VPLocalSearchBox .result { background: var(--s-bg) !important; border: 1px solid var(--s-bg) !important; border-radius: var(--s-radius) !important; outline: none !important; }
+.VPLocalSearchBox .result.selected { background: var(--s-panel2) !important; border-color: var(--s-panel2) !important; }
+.VPLocalSearchBox .result:focus-visible { outline: none !important; }
+.VPLocalSearchBox .titles { color: #fff; font-weight: 600; }
+.VPLocalSearchBox .title-icon { color: var(--s-muted) !important; }
+.VPLocalSearchBox .excerpt { color: var(--s-muted) !important; }
+.VPLocalSearchBox mark { background: transparent !important; color: #fff !important; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.VPLocalSearchBox .search-keyboard-shortcuts { color: var(--s-muted); }
+.VPLocalSearchBox kbd { background: var(--s-panel2) !important; border: 1px solid var(--s-panel2) !important; border-radius: var(--s-radius) !important; box-shadow: none !important; color: #fff; }
+.VPLocalSearchBox .no-results { color: var(--s-muted); }
+
+/* search field: the browser's X = same size, colour and weight as the search icon (18px, muted) */
+.VPLocalSearchBox .search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none; appearance: none; width: 18px; height: 18px; margin: 0 4px 0 8px; cursor: pointer;
+  background: center / 18px 18px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a8a8a' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");
+}
+.VPLocalSearchBox .search-input::-webkit-search-cancel-button:hover {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");
+}
+/* the second (backspace) clear button does the same thing: hide it */
+.VPLocalSearchBox .search-actions .clear-button { display: none !important; }
+.VPLocalSearchBox .search-icon { color: var(--s-muted) !important; }

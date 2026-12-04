@@ -1,34 +1,16 @@
 import type { DefaultTheme } from 'vitepress'
-
 import nav from './navigation/navbar'
 import sidebar from './navigation/sidebar'
 
 const themeConfig: DefaultTheme.Config = {
-
-  logo: {
-    src: '/img/shio.png',
-    width: 24,
-    height: 24,
-  },
-
+  siteTitle: 'Shio',
   nav,
   sidebar,
-
-  outline: [2, 3],
-
-  footer: {
-    message: '<a href="/privacy/">Privacy policy</a>',
-    copyright: `Copyright © ${new Date().getFullYear()} Shio`,
-  },
-
-  lastUpdated: {
-    text: 'Last updated',
-    formatOptions: {
-      forceLocale: true,
-      dateStyle: 'long',
-      timeStyle: 'short',
-    },
-  },
+  outline: { level: [2, 3], label: 'On this page' },
+  search: { provider: 'local' },
+  docFooter: { prev: 'Previous', next: 'Next' },
+  socialLinks: [{ icon: 'github', link: 'https://github.com/Niskly/Shio' }],
+  externalLinkIcon: false,
 }
 
 export default themeConfig

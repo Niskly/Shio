@@ -1,54 +1,43 @@
 ---
-title: Privacy policy
-description: Privacy Policy that explains how Shio collects, uses, and protects users' personal information.
-editLink: false
+layout: page
+title: Privacy
+description: What Shio stores, what it sends and to whom.
+sidebar: false
+aside: false
 ---
 
-# Privacy policy
+<div class="s-page s-narrow">
 
-Shio is an Open Source app.
-This SERVICE is provided at no cost and is intended for use as is.
+<span class="s-kicker">Privacy</span>
 
-This page details our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
+# Privacy
 
-If you choose to use our Service, then you agree to the collection and use of information in relation to this policy.
-The Personal Information that we collect is used for providing and improving the Service.
-We will not use or share your information with anyone except as described in this Privacy Policy.
+Short version: Shio has no ads, no analytics and no trackers. Your library lives on your phone unless you turn on sync.
 
-## Information Collection and Use
+## On your phone
 
-For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information.
-The information that we request will be retained by us and used as described in this privacy policy.
+Your library, history, downloads, settings and profiles are stored on the device and in the Shio folder you pick. Backups you export stay where you save them.
 
-Links to the privacy policy of third-party service providers used by the app:
-* [Google Analytics](https://www.google.com/analytics/terms/)
-* [Firebase Crashlytics](https://firebase.google.com/support/privacy)
+## With a Shio account (optional)
 
-### Analytics Data
+If you sign in, Shio stores your profile (username, display name, avatar, banner), library and reading history in our Firebase database so they sync between phones and shios.me. Your email is used to sign in and to send verification and password reset codes. It is never shown on your profile.
 
-The Service is integrated with Google Analytics to collect anonymized analytics data about Service usage.
+To keep spam out, sign-up and changes are protected by a Cloudflare Turnstile check. The Devices page lists the phones you're signed in on (browser or phone model, rough location) so you can sign them out.
 
-For more information, you can refer to [How Google uses data when you use our partners' sites or apps](https://google.com/policies/privacy/partners/).
+## Connections (optional)
 
-### Crash Reporting
+When you connect Comick, AniList or MangaBaka, Shio stores the login token tied to your Shio account so the connection follows you. Shio only reads and updates your list there. Disconnecting deletes the token.
 
-The Service uses Firebase Crashlytics to collect crash reports and performance data to improve app stability and user experience. This data is anonymized and does not contain personally identifiable information.
+## Sources and extensions
 
-## External Links
+Pages, covers and videos load straight from the sites you read from, or through the extensions you install. Those sites see your IP address like any browser visit. Their privacy policies apply, not ours.
 
-This Service contains links to other sites.
-If you click on a third-party link, you will be directed to that site.
-Note that these external sites are not operated by us.
-Therefore, we strongly advise you to review the Privacy Policy of these websites.
-We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+## Notifications
 
-This includes the use of external tracking services (e.g. MyAnimeList).
+New-chapter pushes go through Firebase Cloud Messaging. Shio sends the IDs of the series you follow so it can tell you when something new comes out.
 
-## Changes to This Privacy Policy
+## Deleting your data
 
-We may periodically update our Privacy Policy.
-Thus, you are advised to review this page periodically for any changes.
+Settings → Account → Edit profile lets you sign out everywhere. To delete your account and everything synced, contact us through [GitHub](https://github.com/Niskly/Shio/issues). Uninstalling Shio removes everything on the phone except your Shio folder.
 
-## Contact Us
-
-If you have any questions or suggestions about this Privacy Policy, do not hesitate to reach out to us on [our Discord server](https://discord.gg/aqua).
+</div>

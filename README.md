@@ -1,73 +1,67 @@
 <div align="center">
 
-<a href="https://shioapp.up.railway.app">
-    <img src="./.github/assets/logo.png" alt="Shio logo" title="Shio logo" width="80"/>
-</a>
+<img src=".github/assets/logo.png" width="104" alt="Shio">
 
 # Shio
 
-### Manga, webtoons, comics and anime — all in one app on Android.
+**Manga, anime and light novels in one black and white Android app.**
 
-[![Download APK](https://img.shields.io/badge/Download-APK-0058A0?style=flat&logo=android&logoColor=white)](https://github.com/Niskly/ShioApp/blob/main/shio.apk?raw=true)
-[![GitHub downloads](https://img.shields.io/github/downloads/Niskly/ShioApp/total?label=downloads&labelColor=27303D&color=0D1117&logo=github&logoColor=FFFFFF&style=flat)](https://github.com/Niskly/ShioApp/releases)
+Extensions · Sync · Offline · Widgets · No ads
 
-## Download
+<br>
 
-Get the latest APK directly:
-
-```
-https://github.com/Niskly/ShioApp/blob/main/shio.apk?raw=true
-```
-
-Or visit the **[download page](https://shioapp.up.railway.app/download/)** on our site.
-
-> Requires Android 8.0 or higher.
-
-## About
-
-**Shio** is a free and open-source Android app for reading manga, webtoons, and comics, and watching anime — all from hundreds of sources in one place.
-
-- Hundreds of manga, webtoon, comic, and anime sources
-- Automatic tracking with MyAnimeList, AniList, Kitsu, and more
-- Multiple reading modes and deep customization
-- Easy backup and restore so you never lose your progress
-
-## Website
-
-The source for [shioapp.up.railway.app](https://shioapp.up.railway.app) lives in the `website/` directory, built with [VitePress](https://vitepress.dev).
-
-```bash
-cd website
-pnpm install
-pnpm dev
-```
-
-## Contributing
-
-[Code of conduct](./CODE_OF_CONDUCT.md) · [Contributing guide](./CONTRIBUTING.md)
-
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
-### Credits
-
-Thank you to all the people who have contributed!
-
-<a href="https://github.com/Niskly/ShioApp/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=Niskly/ShioApp" alt="Shio contributors" title="Shio contributors" width="600"/>
-</a>
-
-### Disclaimer
-
-The developer(s) of this application have no affiliation with the content providers available, and this application hosts zero content.
-
-### License
-
-<pre>
-Copyright © 2024 The Shio Open Source Project
-
-This Source Code Form is subject to the terms of the Mozilla Public
-License, v. 2.0. If a copy of the MPL was not distributed with this
-file, You can obtain one at http://mozilla.org/MPL/2.0/.
-</pre>
+[![Download](https://img.shields.io/badge/Download-APK-ffffff?style=for-the-badge&labelColor=000000&logo=android&logoColor=ffffff)](https://github.com/Niskly/Shio/raw/main/shio.apk)
+[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FNiskly%2FShioApp%2Fmain%2Frelease.json&query=%24.version&label=version&style=for-the-badge&color=ffffff&labelColor=000000)](https://github.com/Niskly/Shio/raw/main/shio.apk)
+[![Android](https://img.shields.io/badge/Android-8.0%2B-ffffff?style=for-the-badge&labelColor=000000)](#)
 
 </div>
+
+---
+
+## What it is
+
+One app for everything you read and watch:
+
+| | |
+| --- | --- |
+| **Manga** | Comick for discovery, chapters from built-in sources and Mihon extensions, merged on one page. |
+| **Anime** | AniList for discovery, a real player with sub/dub servers, skip intro, auto next, PiP and downloads. |
+| **Novels** | MangaBaka for discovery, a text reader with its own font, size and spacing settings. |
+
+## Highlights
+
+- **Bring your own sources.** Runs Mihon, Aniyomi and Tsundoku extensions. Add any repo link.
+- **Synced both ways.** Optional Shio account, plus Comick, AniList and MangaBaka connections.
+- **Offline first.** Chapters, episodes and novel chapters download into your own Shio folder.
+- **A reader that gets out of the way.** Long strip or paged, pinch and double tap zoom, crop borders, auto scroll.
+- **Know when it drops.** New chapters and episodes as push notifications, with the cover.
+- **Outside the app.** Widgets, app shortcuts, "Search in Shio" from any selected text, and Comick / AniList / MAL / MangaDex links open in Shio.
+- **Yours.** Up to six profiles, app and profile lock, Pure black and a dozen themes, ten fonts.
+
+## Get it
+
+1. Download **[shio.apk](https://github.com/Niskly/Shio/raw/main/shio.apk)** on your phone.
+2. Open it and allow the install.
+3. Done. Shio updates itself from here on.
+
+## This repo
+
+```
+shio.apk        latest build (the app's updater downloads this)
+release.json    version and notes (the app's updater reads this)
+lists/          source catalogues the app downloads
+assets/email/   images used in Shio's emails
+website/        the website (VitePress)
+```
+
+Don't rename `shio.apk` or `release.json`: the app looks for them.
+
+## Author
+
+Made by **[Niskly](https://github.com/Niskly)**.
+
+## Disclaimer
+
+Shio doesn't host any content. Series come from third-party sources and extensions that Shio has no control over.
+
+<div align="center"><sub>© Shio · <a href="LICENSE">MPL-2.0</a></sub></div>

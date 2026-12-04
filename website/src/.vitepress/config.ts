@@ -1,4 +1,3 @@
-import { copyFileSync, existsSync } from 'node:fs'
 import process from 'node:process'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig, loadEnv } from 'vitepress'
@@ -30,11 +29,7 @@ export default defineConfig({
       alias: [{ find: /^.*\/VPSwitchAppearance\.vue$/, replacement: fileURLToPath(new URL('./theme/components/ThemeButton.vue', import.meta.url)) }],
     },
   },
-  // the APK next to the site (same origin): the Download button saves it straight away, from the host's CDN
-  buildEnd: (site) => {
-    const apk = fileURLToPath(new URL('../../../shio.apk', import.meta.url))
-    if (existsSync(apk)) copyFileSync(apk, `${site.outDir}/shio.apk`)
-  },
+  // /shio.apk = a Netlify redirect to the APK on GitHub (website/src/public/_redirects)
   transformHead: ({ pageData }) => {
     const url = `${hostname}/${pageData.relativePath.replace(/((^|\/)index)?\.md$/, '$2')}`
     const t = pageData.frontmatter.title ? `${pageData.frontmatter.title} | Shio` : 'Shio'

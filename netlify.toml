@@ -1,12 +1,14 @@
-[build.environment]
-  NODE_VERSION = "24"
-
+# Netlify: builds the website/ folder. App releases and list updates (shio.apk, release.json, lists/)
+# don't change website/, so they're skipped and don't use deploy credits.
 [build]
   base = "website"
   publish = "dist"
+  command = "pnpm build"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- ."
+
+[build.environment]
+  NODE_VERSION = "22"
+  PNPM_VERSION = "11.25.0"
 
 [context.production]
-  command = "VITE_HOSTNAME=$URL pnpm build"
-
-[context.deploy-preview]
-  command = "VITE_HOSTNAME=$DEPLOY_PRIME_URL pnpm build"
+  command = "VITE_HOSTNAME=https://shios.me pnpm build"

@@ -33,6 +33,13 @@ const notifs = {
 } as const
 const notif = computed(() => notifs[mode.value.k])
 
+// hero backdrop: every cover (manga, anime, novels) in 7 slow-drifting columns, faded into black
+const allCovers = [...CV.manga, ...CV.anime, ...CV.novel].map(c => c.cover)
+const wallCols = Array.from({ length: 7 }, (_, i) => {
+  const col = Array.from({ length: 6 }, (_, j) => allCovers[(i * 6 + j * 5 + i) % allCovers.length])
+  return [...col, ...col] // twice, so the drift loops without a jump
+})
+
 const stats = [
   { n: '3', t: 'modes in one app' },
   { n: '2,000+', t: 'extensions you can add' },
@@ -70,6 +77,13 @@ const faq = [
   <div class="home s-page">
     <!-- ───── hero ───── -->
     <section class="hero">
+      <div class="wall" aria-hidden="true">
+        <div class="wall-in">
+          <div v-for="(col, i) in wallCols" :key="i" class="wcol" :class="{ up: i % 2 === 0 }">
+            <img v-for="(c, j) in col" :key="j" :src="c" alt="" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
       <div class="wrap hero-grid">
         <div class="copy">
           <h1>
@@ -238,13 +252,24 @@ const faq = [
 .btn.ghost:hover { background: #262626; border-color: #262626; }
 
 /* ── hero ── */
-.hero {
-  position: relative; padding: 72px 0 56px;
+.hero { position: relative; padding: 72px 0 56px; background: #000; overflow: hidden; isolation: isolate; }
+/* faded cover wall behind the hero: tilted, dark, slowly drifting, melting into black at every edge */
+.wall { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.wall-in {
+  position: absolute; left: 50%; top: 50%; width: 140%; height: 220%;
+  display: grid; grid-template-columns: repeat(7, 1fr); gap: 14px;
+  transform: translate(-50%, -50%) rotate(-10deg);
+}
+.wcol { display: flex; flex-direction: column; gap: 14px; animation: drift 90s linear infinite; will-change: transform; }
+.wcol.up { animation-direction: reverse; }
+.wcol img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; display: block; filter: grayscale(0.35) brightness(0.55) contrast(1.05); opacity: 0.55; }
+@keyframes drift { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+.wall::after {
+  content: ''; position: absolute; inset: 0;
   background:
-    radial-gradient(circle at 75% 35%, rgba(255, 255, 255, 0.07), transparent 42%),
-    linear-gradient(to bottom, transparent, #000 95%),
-    repeating-linear-gradient(90deg, #0b0b0b 0 1px, transparent 1px 64px),
-    repeating-linear-gradient(0deg, #0b0b0b 0 1px, transparent 1px 64px);
+    radial-gradient(ellipse 60% 70% at 30% 45%, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.55) 60%, transparent 100%),
+    linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.55) 22%, rgba(0, 0, 0, 0.55) 70%, #000 100%),
+    linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.35) 55%, rgba(0, 0, 0, 0.7));
 }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; align-items: center; gap: 48px; }
 .eyebrow {
@@ -365,6 +390,9 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
   .fc-btns { width: 100%; max-width: 360px; }
 
   .hero { padding: 12px 0 40px; }
+  .wall-in { width: 220%; grid-template-columns: repeat(7, 1fr); gap: 10px; }
+  .wcol { gap: 10px; }
+  .wall::after { background: radial-gradient(ellipse 80% 45% at 50% 30%, rgba(0, 0, 0, 0.5), transparent 100%), linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.6) 18%, rgba(0, 0, 0, 0.75) 55%, #000 100%); }
   .hero-grid { grid-template-columns: 1fr; gap: 36px; }
   .stage { order: -1; }
   .copy { text-align: center; display: flex; flex-direction: column; align-items: center; }
@@ -405,6 +433,7 @@ h2 { margin: 0; font-size: clamp(30px, 4vw, 48px); font-weight: 900; letter-spac
   .stat b { font-size: 28px; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .wcol { animation: none; }
   .notif, .dot { animation: none; }
 }
 </style>

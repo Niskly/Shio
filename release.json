@@ -1,12 +1,24 @@
 {
-  "version": "1.44.1",
-  "versionCode": 218,
+  "version": "1.45.0",
+  "versionCode": 219,
   "date": "2026-12-04",
   "min_android": "8.0",
   "notes": [
-    "Tablets and Chromebooks: side rail and two-pane series page",
+    "Welcome: new Permissions step with Enable buttons (notifications, run in background, install updates)",
+    "Tablets and Chromebooks: side rail instead of the bottom bar",
+    "Tablets and Chromebooks: manga, anime and novel series pages split into info and chapters / episodes",
+    "Tablets and Chromebooks: right-sized cards and more columns on Home, Browse, Library and search",
+    "Notification buttons: Read / Watch and Mute, update notification: Later and Download",
+    "Select text in any app and tap Shio to search it",
+    "Open Comick, AniList, MyAnimeList and MangaDex links in Shio",
+    "Reader: double tap and pinch to zoom",
+    "New Edit profile page in Settings → Account",
+    "Sync now shows its cooldown countdown",
+    "Notifications: refresh shows a full-page loader",
+    "Slimmer search widget without the logo, new widget previews",
+    "Mode button: black letter on white accents, white with outline on the rest",
     "Novel reader: end of chapter lined up like the manga reader",
-    "Mode button: black letter on white accents"
+    "Updates now come from the renamed Shio repo"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

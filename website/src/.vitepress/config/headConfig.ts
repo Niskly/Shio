@@ -5,6 +5,7 @@ const headConfig: HeadConfig[] = [
   ['meta', { name: 'theme-color', content: '#000000' }],
   ['meta', { name: 'msapplication-TileColor', content: '#000000' }],
   ['meta', { name: 'color-scheme', content: 'dark' }],
+  ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1, interactive-widget=resizes-content' }],
   ['link', { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
   ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32x32.png' }],
   ['link', { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16x16.png' }],

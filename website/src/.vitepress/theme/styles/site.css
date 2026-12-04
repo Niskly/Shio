@@ -163,3 +163,26 @@ html:not(.dark) video,
 html:not(.dark) .blur-src { filter: invert(1); }
 /* the blurred cover behind the mock series page keeps its own blur */
 html:not(.dark) .bd { filter: invert(1) blur(calc(4 * var(--dp))) !important; }
+
+/* ── search on phones: full screen, the bar never scrolls away, results scroll inside ── */
+@media (max-width: 767px) {
+  .VPLocalSearchBox { position: fixed !important; inset: 0 !important; z-index: 100; }
+  .VPLocalSearchBox .shell {
+    position: fixed !important; inset: 0 !important; margin: 0 !important; width: 100% !important;
+    height: 100dvh !important; max-height: none !important; padding: 0 !important; border-radius: 0 !important;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .VPLocalSearchBox .search-bar {
+    flex: none; position: sticky; top: 0; z-index: 2; margin: 10px 12px 6px !important; height: 46px;
+  }
+  .VPLocalSearchBox .search-input { font-size: 16px !important; } /* 16px = iOS doesn't zoom in */
+  .VPLocalSearchBox .back-button { display: grid !important; place-items: center; width: 40px; height: 40px; color: #fff !important; }
+  .VPLocalSearchBox .back-button .vpi-arrow-left { width: 20px; height: 20px; }
+  .VPLocalSearchBox .results {
+    flex: 1; min-height: 0; overflow-y: auto !important; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+    margin: 0 !important; padding: 0 12px calc(16px + env(safe-area-inset-bottom)) !important;
+  }
+}
+/* doc footer: first page has no "Previous" → "Go to / Home" in its place */
+.VPDocFooter .pager-link.prev[href="/"] .desc { font-size: 0; }
+.VPDocFooter .pager-link.prev[href="/"] .desc::before { content: 'Go to'; font-size: 12px; }

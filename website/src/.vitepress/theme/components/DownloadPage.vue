@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { APK_URL, useRelease } from './useRelease'
+import { computed, ref } from 'vue'
+import { APK_URL, prettyDate, useRelease } from './useRelease'
 
 const rel = useRelease()
 /** 12/04/26 like the webapp */
@@ -7,6 +8,12 @@ function shortDate(d: string) {
   const t = new Date(`${d}T12:00:00Z`)
   return Number.isNaN(t.getTime()) ? d : t.toLocaleDateString('en-US', { month: '2-digit', day: '2-digit', year: '2-digit' })
 }
+const showAll = ref(false)
+const shown = computed(() => (showAll.value ? rel.releases : rel.releases.slice(0, 8)))
+const links = [
+  { t: 'Downloads and the Shio folder', d: 'Where chapters and episodes are saved, Wi-Fi only, limits.', href: '/docs/downloads' },
+  { t: 'Extension repos', d: 'Manga, anime and novel repos that work in Shio.', href: '/docs/repos' },
+]
 const steps = [
   { t: 'Download the APK', d: 'Tap the button. Your browser saves shio.apk to Downloads.' },
   { t: 'Allow the install', d: 'Open the file. If Android asks, allow "Install unknown apps" for your browser, then go back.' },
@@ -45,6 +52,29 @@ const steps = [
           </ul>
         </section>
 
+        <section v-if="rel.releases?.length" class="releases">
+          <h2>All releases</h2>
+          <p class="sub">{{ rel.releases.length }} releases. The app updates itself, so you only need the newest.</p>
+          <table>
+            <thead><tr><th>Version</th><th>Date</th><th>Changes</th></tr></thead>
+            <tbody>
+              <tr v-for="r in shown" :key="r.version">
+                <td class="v">{{ r.version }}</td>
+                <td class="d">{{ prettyDate(r.date) }}</td>
+                <td><ul><li v-for="n in r.notes" :key="n">{{ n }}</li></ul></td>
+              </tr>
+            </tbody>
+          </table>
+          <button v-if="rel.releases.length > 8" class="more" @click="showAll = !showAll">
+            {{ showAll ? 'Show fewer' : `Show all ${rel.releases.length} releases` }}
+          </button>
+        </section>
+        <section class="links">
+          <h2>More</h2>
+          <div class="link-grid">
+            <a v-for="l in links" :key="l.href" class="link" :href="l.href"><b>{{ l.t }}</b><span>{{ l.d }}</span></a>
+          </div>
+        </section>
         <section class="steps">
           <h2>Install in three steps</h2>
           <ol>
@@ -76,7 +106,20 @@ const steps = [
 .btn { display: flex; align-items: center; justify-content: center; width: 100%; padding: 12px 22px; border-radius: var(--s-radius); background: #fff; color: #000 !important; border: 1px solid #fff; font-size: 15px; font-weight: 800; text-decoration: none !important; white-space: nowrap; }
 .btn:hover { background: #e6e6e6; border-color: #e6e6e6; }
 h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; font-size: 22px; font-weight: 900; letter-spacing: -0.02em; }
-.notes, .steps { margin-top: 40px; }
+.notes, .steps, .releases, .links { margin-top: 40px; }
+.releases table { margin: 16px 0 0 !important; }
+.releases th, .releases td { padding: 12px 16px !important; vertical-align: top; text-align: left; }
+.releases td.v { font-weight: 800; color: #fff; white-space: nowrap; }
+.releases td.d { color: var(--s-muted); white-space: nowrap; font-size: 14px; }
+.releases td ul { margin: 0 !important; padding-left: 18px !important; }
+.releases td li { margin: 0 0 4px !important; font-size: 14px; line-height: 1.5; color: #dcdcdc; }
+.more { margin-top: 8px; width: 100%; padding: 12px; font-weight: 800; color: #fff; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); cursor: pointer; }
+.more:hover { background: #262626; border-color: #262626; }
+.link-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.link { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius); text-decoration: none !important; }
+.link:hover { background: var(--s-panel2); border-color: var(--s-panel2); }
+.link b { font-size: 16px; font-weight: 800; color: #fff; }
+.link span { color: #bdbdbd; font-size: 14px; font-weight: 500; }
 .sub { margin: -6px 0 0 !important; color: var(--s-muted); font-size: 14.5px; }
 .sub b { color: #fff; }
 .notes ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
@@ -88,5 +131,5 @@ h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; f
 .steps b { font-size: 16px; font-weight: 800; }
 .steps p { margin: 4px 0 0; color: #bdbdbd; font-size: 15px; line-height: 1.55; }
 .help { margin-top: 16px; color: var(--s-muted); font-size: 14px; }
-@media (max-width: 640px) { .card { flex-wrap: wrap; gap: 14px; padding: 16px; } .icon { width: 60px; height: 60px; } .side { width: 100%; } .t { font-size: 32px !important; } }
+@media (max-width: 640px) { .link-grid { grid-template-columns: 1fr; } .releases th:nth-child(2), .releases td.d { display: none; } .card { flex-wrap: wrap; gap: 14px; padding: 16px; } .icon { width: 60px; height: 60px; } .side { width: 100%; } .t { font-size: 32px !important; } }
 </style>

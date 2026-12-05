@@ -121,6 +121,7 @@ const steps = [
 .btn { display: flex; align-items: center; justify-content: center; width: 100%; padding: 12px 22px; border-radius: var(--s-radius); background: #fff; color: #000 !important; border: 1px solid #fff; font-size: 15px; font-weight: 800; text-decoration: none !important; white-space: nowrap; }
 .btn:hover { background: #e6e6e6; border-color: #e6e6e6; }
 h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; font-size: 22px; font-weight: 900; letter-spacing: -0.02em; }
+h2 .header-anchor { top: 0 !important; }
 .notes, .steps, .releases, .links { margin-top: 40px; }
 .releases table { margin: 16px 0 0 !important; }
 .releases th, .releases td { padding: 12px 16px !important; vertical-align: top; text-align: left; }

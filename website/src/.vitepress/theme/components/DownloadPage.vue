@@ -49,14 +49,14 @@ const steps = [
         </div>
 
         <section v-if="rel.notes.length" class="notes">
-          <h2>What's new in {{ rel.version }}</h2>
+          <h2 id="whats-new">What's new in {{ rel.version }}</h2>
           <ul>
             <li v-for="(n, i) in rel.notes" :key="n"><span class="num">{{ i + 1 }}</span>{{ n }}</li>
           </ul>
         </section>
 
         <section v-if="rel.releases?.length" class="releases">
-          <h2>All releases</h2>
+          <h2 id="all-releases">All releases</h2>
           <p class="sub">{{ rel.releases.length }} releases. The app updates itself, so you only need the newest.</p>
           <table>
             <thead><tr><th>Version</th><th>Date</th><th>Changes</th></tr></thead>
@@ -78,13 +78,13 @@ const steps = [
           </button>
         </section>
         <section class="links">
-          <h2>More</h2>
+          <h2 id="more">More</h2>
           <div class="link-grid">
             <a v-for="l in links" :key="l.href" class="link" :href="l.href"><b>{{ l.t }}</b><span>{{ l.d }}</span></a>
           </div>
         </section>
         <section class="steps">
-          <h2>Install in three steps</h2>
+          <h2 id="install">Install in three steps</h2>
           <ol>
             <li v-for="(s, i) in steps" :key="s.t">
               <span class="n">{{ i + 1 }}</span>

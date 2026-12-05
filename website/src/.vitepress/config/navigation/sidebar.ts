@@ -6,6 +6,7 @@ const sidebar: DefaultTheme.SidebarMulti = {
       text: 'Start',
       items: [
         { text: 'Download', link: '/docs/download' },
+        { text: 'Chrome extension', link: '/docs/extension' },
         { text: 'Getting started', link: '/docs/' },
         { text: 'Install and update', link: '/docs/install' },
       ],

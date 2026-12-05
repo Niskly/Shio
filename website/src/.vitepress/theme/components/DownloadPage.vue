@@ -98,6 +98,7 @@ const steps = [
             </li>
           </ol>
           <p class="help">Stuck? See <a href="/docs/install">Install and update</a> or <a href="/docs/troubleshooting">Troubleshooting</a>.</p>
+          <p class="help">On a computer? <a href="/docs/extension">Get the Shio browser extension</a>.</p>
         </section>
       </div>
     </div>

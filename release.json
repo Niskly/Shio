@@ -1,26 +1,14 @@
 {
-  "version": "1.47.0",
-  "versionCode": 221,
+  "version": "1.47.1",
+  "versionCode": 222,
   "date": "2026-12-05",
   "min_android": "8.0",
   "notes": [
-    "Profile fixes",
-    "Tv cast",
-    "Welcome: new Permissions step with Enable buttons (notifications, run in background, install updates)",
-    "Tablets and Chromebooks: side rail instead of the bottom bar",
-    "Tablets and Chromebooks: manga, anime and novel series pages split into info and chapters / episodes",
-    "Tablets and Chromebooks: right-sized cards and more columns on Home, Browse, Library and search",
-    "Notification buttons: Read / Watch and Mute, update notification: Later and Download",
-    "Select text in any app and tap Shio to search it",
-    "Open Comick, AniList, MyAnimeList and MangaDex links in Shio",
-    "Reader: double tap and pinch to zoom",
-    "New Edit profile page in Settings → Account",
-    "Sync now shows its cooldown countdown",
-    "Notifications: refresh shows a full-page loader",
-    "Slimmer search widget without the logo, new widget previews",
-    "Mode button: black letter on white accents, white with outline on the rest",
-    "Novel reader: end of chapter lined up like the manga reader",
-    "Updates now come from the renamed Shio repo"
+    "Reader: pages you scrolled past don't reload",
+    "New Episodes / New Chapters: removed series disappear",
+    "New profiles start with default settings",
+    "MangaBaka connection is per profile",
+    "Google sign-up shows a loader instead of the form"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

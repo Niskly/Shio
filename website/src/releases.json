@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.47.1",
+  "versionCode": 222,
+  "date": "2026-12-05",
+  "notes": [
+   "Reader: pages you scrolled past don't reload",
+   "New Episodes / New Chapters: removed series disappear",
+   "New profiles start with default settings",
+   "MangaBaka connection is per profile",
+   "Google sign-up shows a loader instead of the form"
+  ]
+ },
+ {
   "version": "1.47.0",
   "versionCode": 221,
   "date": "2026-12-05",

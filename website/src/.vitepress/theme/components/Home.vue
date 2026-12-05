@@ -101,7 +101,7 @@ const faq = [
             <span class="short">Manga, anime and novels in one app. Your extensions, synced and offline.</span>
           </p>
           <div class="ctas">
-            <a class="btn primary" :href="APK_URL" download>Download APK</a>
+            <a class="btn primary" :href="APK_URL" download>Download</a>
             <a class="btn ghost" href="/docs/">How it works</a>
           </div>
           <p class="fine">

@@ -47,7 +47,7 @@ const steps = [
               <span v-if="rel.date">{{ shortDate(rel.date) }}</span>
               <span v-if="rel.sizeMb">{{ rel.sizeMb }} MB</span>
             </div>
-            <a class="btn" :href="APK_URL" download>Download APK</a>
+            <a class="btn" :href="APK_URL" download>Download</a>
           </div>
         </div>
 
@@ -127,9 +127,9 @@ h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; f
 .releases td.v { font-weight: 800; color: #fff; white-space: nowrap; }
 .releases td.d { color: var(--s-muted); white-space: nowrap; font-size: 14px; }
 .releases td ul { margin: 0 !important; padding-left: 18px !important; }
-.more-notes { margin-top: 4px; padding: 0; background: none; border: 0; color: var(--s-accent, #7b9cbf); font-size: 13px; font-weight: 700; cursor: pointer; }
+.more-notes { display: block; margin: 4px 0 0 auto; padding: 0; background: none; border: 0; color: var(--s-accent, #7b9cbf); font-size: 13px; font-weight: 700; cursor: pointer; }
 .releases td li { margin: 0 0 4px !important; font-size: 14px; line-height: 1.5; color: #dcdcdc; }
-.notes .more-notes { margin-top: 12px; }
+.notes .more-notes { margin-top: 12px; display: block; margin-left: auto; }
 .more { margin-top: 8px; width: 100%; padding: 12px; font-weight: 800; color: #fff; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); cursor: pointer; }
 .more:hover { background: #262626; border-color: #262626; }
 .link-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }

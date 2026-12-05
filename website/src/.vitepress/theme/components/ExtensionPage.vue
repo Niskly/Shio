@@ -35,7 +35,7 @@ const features = [
               <span>{{ sizeMb }} MB</span>
               <span>Zip</span>
             </div>
-            <a class="btn" href="/shio-extension.zip" download>Download zip</a>
+            <a class="btn" href="/shio-extension.zip" download>Download</a>
           </div>
         </div>
 

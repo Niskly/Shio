@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.47.2",
+  "versionCode": 223,
+  "date": "2026-12-05",
+  "notes": [
+   "Reader: scroll-back pages no longer reload",
+   "New Episodes and New Chapters hide removed series",
+   "New profiles start with default settings",
+   "MangaBaka connection is per profile",
+   "Google sign-up shows a loading screen",
+   "Supported links: comick.dev only"
+  ]
+ },
+ {
   "version": "1.47.1",
   "versionCode": 222,
   "date": "2026-12-05",

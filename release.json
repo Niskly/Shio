@@ -1,14 +1,15 @@
 {
-  "version": "1.47.1",
-  "versionCode": 222,
+  "version": "1.47.2",
+  "versionCode": 223,
   "date": "2026-12-05",
   "min_android": "8.0",
   "notes": [
-    "Reader: pages you scrolled past don't reload",
-    "New Episodes / New Chapters: removed series disappear",
+    "Reader: scroll-back pages no longer reload",
+    "New Episodes and New Chapters hide removed series",
     "New profiles start with default settings",
     "MangaBaka connection is per profile",
-    "Google sign-up shows a loader instead of the form"
+    "Google sign-up shows a loading screen",
+    "Supported links: comick.dev only"
   ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521

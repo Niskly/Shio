@@ -31,7 +31,7 @@ const steps = [
   <div class="dl">
     <div>
       <div>
-        <h1 class="t">Get <span class="mk">Shio</span> for Android</h1>
+        <h1 id="get-shio-for-android" class="t" tabindex="-1">Get <span class="mk">Shio</span> for Android <a class="header-anchor" href="#get-shio-for-android" aria-label="Permalink to &quot;Get Shio for Android&quot;">&#8203;</a></h1>
         <p class="lead">One APK, about {{ rel.sizeMb ?? 35 }} MB. After this, Shio updates itself: it checks on launch and shows what's new.</p>
 
         <!-- = shios.me /downloads card: icon · name + requirement · chips row over the button -->
@@ -52,7 +52,7 @@ const steps = [
         </div>
 
         <section v-if="rel.notes.length" class="notes">
-          <h2 id="whats-new">What's new in {{ rel.version }}</h2>
+          <h2 id="whats-new" tabindex="-1">What's new in {{ rel.version }} <a class="header-anchor" href="#whats-new" :aria-label="`Permalink to &quot;What's new in ${rel.version}&quot;`">&#8203;</a></h2>
           <ul>
             <li v-for="(n, i) in newShown" :key="n"><span class="num">{{ i + 1 }}</span>{{ n }}</li>
           </ul>
@@ -62,7 +62,7 @@ const steps = [
         </section>
 
         <section v-if="rel.releases?.length" class="releases">
-          <h2 id="all-releases">All releases</h2>
+          <h2 id="all-releases" tabindex="-1">All releases <a class="header-anchor" href="#all-releases" aria-label="Permalink to &quot;All releases&quot;">&#8203;</a></h2>
           <p class="sub">{{ rel.releases.length }} releases. The app updates itself, so you only need the newest.</p>
           <table>
             <thead><tr><th>Version</th><th>Date</th><th>Changes</th></tr></thead>
@@ -84,13 +84,13 @@ const steps = [
           </button>
         </section>
         <section class="links">
-          <h2 id="more">More</h2>
+          <h2 id="more" tabindex="-1">More <a class="header-anchor" href="#more" aria-label="Permalink to &quot;More&quot;">&#8203;</a></h2>
           <div class="link-grid">
             <a v-for="l in links" :key="l.href" class="link" :href="l.href"><b>{{ l.t }}</b><span>{{ l.d }}</span></a>
           </div>
         </section>
         <section class="steps">
-          <h2 id="install">Install in three steps</h2>
+          <h2 id="install" tabindex="-1">Install in three steps <a class="header-anchor" href="#install" aria-label="Permalink to &quot;Install in three steps&quot;">&#8203;</a></h2>
           <ol>
             <li v-for="(s, i) in steps" :key="s.t">
               <span class="n">{{ i + 1 }}</span>

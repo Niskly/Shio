@@ -20,7 +20,7 @@ const features = [
   <div class="dl">
     <div>
       <div>
-        <h1 class="t">Get <span class="mk">Shio</span> for your browser</h1>
+        <h1 id="get-shio-for-your-browser" class="t" tabindex="-1">Get <span class="mk">Shio</span> for your browser <a class="header-anchor" href="#get-shio-for-your-browser" aria-label="Permalink to &quot;Get Shio for your browser&quot;">&#8203;</a></h1>
         <p class="lead">The Shio icon next to the address bar: it notices the series pages you open, saves them to your account and keeps your trackers in sync. Chrome, Edge, Brave and Opera.</p>
 
         <div class="card">
@@ -40,7 +40,7 @@ const features = [
         </div>
 
         <section class="steps">
-          <h2>Install in three steps</h2>
+          <h2 id="install" tabindex="-1">Install in three steps <a class="header-anchor" href="#install" aria-label="Permalink to &quot;Install in three steps&quot;">&#8203;</a></h2>
           <ol>
             <li v-for="(s, i) in steps" :key="s.t">
               <span class="n">{{ i + 1 }}</span>
@@ -50,7 +50,7 @@ const features = [
         </section>
 
         <section class="notes">
-          <h2>What it does</h2>
+          <h2 id="what-it-does" tabindex="-1">What it does <a class="header-anchor" href="#what-it-does" aria-label="Permalink to &quot;What it does&quot;">&#8203;</a></h2>
           <table class="tbl">
             <thead>
               <tr><th>Feature</th><th>What you get</th></tr>
@@ -62,7 +62,7 @@ const features = [
         </section>
 
         <section class="notes">
-          <h2>What it is not</h2>
+          <h2 id="what-it-is-not" tabindex="-1">What it is not <a class="header-anchor" href="#what-it-is-not" aria-label="Permalink to &quot;What it is not&quot;">&#8203;</a></h2>
           <ul>
             <li><div><b>Not a reader</b><p>There is no reader or player in the popup. Shio opens the series where you read or watch it, and the app does the reading.</p></div></li>
             <li><div><b>Not a tracker of everywhere</b><p>It only runs on websites you turn on in Settings → Websites. All-website tracking is a switch you choose, never on by default.</p></div></li>

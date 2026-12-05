@@ -9,7 +9,10 @@ function shortDate(d: string) {
   return Number.isNaN(t.getTime()) ? d : t.toLocaleDateString('en-US', { month: '2-digit', day: '2-digit', year: '2-digit' })
 }
 const showAll = ref(false)
-const shown = computed(() => (showAll.value ? rel.releases : rel.releases.slice(0, 8)))
+const open = ref<Record<string, boolean>>({})
+const LINES = 2
+function notesOf(r: { version: string, notes: string[] }) { return open.value[r.version] ? r.notes : r.notes.slice(0, LINES) }
+const shown = computed(() => (showAll.value ? rel.releases : rel.releases.slice(0, 5)))
 const links = [
   { t: 'Downloads and the Shio folder', d: 'Where chapters and episodes are saved, Wi-Fi only, limits.', href: '/docs/downloads' },
   { t: 'Extension repos', d: 'Manga, anime and novel repos that work in Shio.', href: '/docs/repos' },
@@ -61,11 +64,16 @@ const steps = [
               <tr v-for="r in shown" :key="r.version">
                 <td class="v">{{ r.version }}</td>
                 <td class="d">{{ prettyDate(r.date) }}</td>
-                <td><ul><li v-for="n in r.notes" :key="n">{{ n }}</li></ul></td>
+                <td>
+                  <ul><li v-for="n in notesOf(r)" :key="n">{{ n }}</li></ul>
+                  <button v-if="r.notes.length > 2" class="more-notes" @click="open[r.version] = !open[r.version]">
+                    {{ open[r.version] ? 'Show less' : `Show ${r.notes.length - 2} more` }}
+                  </button>
+                </td>
               </tr>
             </tbody>
           </table>
-          <button v-if="rel.releases.length > 8" class="more" @click="showAll = !showAll">
+          <button v-if="rel.releases.length > 5" class="more" @click="showAll = !showAll">
             {{ showAll ? 'Show fewer' : `Show all ${rel.releases.length} releases` }}
           </button>
         </section>
@@ -112,6 +120,7 @@ h2 { margin: 0 0 14px !important; padding: 0 !important; border: 0 !important; f
 .releases td.v { font-weight: 800; color: #fff; white-space: nowrap; }
 .releases td.d { color: var(--s-muted); white-space: nowrap; font-size: 14px; }
 .releases td ul { margin: 0 !important; padding-left: 18px !important; }
+.more-notes { margin-top: 4px; padding: 0; background: none; border: 0; color: var(--s-accent, #7b9cbf); font-size: 13px; font-weight: 700; cursor: pointer; }
 .releases td li { margin: 0 0 4px !important; font-size: 14px; line-height: 1.5; color: #dcdcdc; }
 .more { margin-top: 8px; width: 100%; padding: 12px; font-weight: 800; color: #fff; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); cursor: pointer; }
 .more:hover { background: #262626; border-color: #262626; }

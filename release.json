@@ -1,5 +1,11 @@
 {
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
-  "lists_version": 202611081521
+  "lists_version": 202611081521,
+  "version": "1.0.0",
+  "versionCode": 241,
+  "date": "2026-12-09",
+  "notes": [
+    "Fixes and improvements"
+  ]
 }

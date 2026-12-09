@@ -27,12 +27,12 @@ const showFooter = computed(() => !page.value.relativePath.startsWith('docs/') &
 
 <template>
   <svg class="shio-filters" width="0" height="0" aria-hidden="true" focusable="false">
-    <!-- day theme: inverted black/cream → cream paper. Scales each channel so white becomes #f3e9d2 -->
+    <!-- day theme: inverted black/cream → cream paper. White → #f3e9d2, and the inverted cream (#0c162d) → pure black -->
     <filter id="shio-cream" color-interpolation-filters="sRGB">
       <feComponentTransfer>
-        <feFuncR type="linear" slope="0.952941" />
-        <feFuncG type="linear" slope="0.913725" />
-        <feFuncB type="linear" slope="0.823529" />
+        <feFuncR type="linear" slope="1" intercept="-0.047059" />
+        <feFuncG type="linear" slope="1" intercept="-0.086275" />
+        <feFuncB type="linear" slope="1" intercept="-0.176471" />
       </feComponentTransfer>
     </filter>
   </svg>

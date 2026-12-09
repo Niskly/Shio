@@ -1,8 +1,8 @@
 import { onMounted, reactive } from 'vue'
 import { data } from '../data/release.data'
 
-/** served by the site itself (copied at build), so <a download> saves it instead of opening GitHub */
-export const APK_URL = '/shio.apk'
+/** served from GitHub Releases CDN — fast, no throttling */
+export const APK_URL = 'https://github.com/Niskly/Shio/releases/latest/download/shio.apk'
 export const REPO_URL = 'https://github.com/Niskly/Shio'
 const LIVE = 'https://raw.githubusercontent.com/Niskly/Shio/main/release.json'
 

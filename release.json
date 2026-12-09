@@ -2,12 +2,12 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.13",
-  "versionCode": 254,
+  "version": "1.0.14",
+  "versionCode": 255,
   "date": "2026-12-09",
   "notes": [
-    "Import / Export: added novel import and export (AniList, MAL, Shio CSV)",
-    "Import / Export: added import and export backup"
+    "MangaBaka: restores connection when logging in on a new device",
+    "Who's reading: deco flash on entry fully fixed"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.13/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.14/shio.apk"
 }

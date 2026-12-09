@@ -1,14 +1,5 @@
 {
-  "version": "1.47.19",
-  "versionCode": 240,
-  "date": "2026-12-09",
   "min_android": "8.0",
-  "notes": [
-    "Reader: exact bottom spacing, controls no longer jump, bars borderless",
-    "MangaBaka connects as guest again",
-    "Edit profile: Your photo header for accounts too",
-    "History: photos saved per profile, with a remove button"
-  ],
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521
 }

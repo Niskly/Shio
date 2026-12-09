@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.47.19",
+  "versionCode": 240,
+  "date": "2026-12-09",
+  "notes": [
+   "Reader: exact bottom spacing, controls no longer jump, bars borderless",
+   "MangaBaka connects as guest again",
+   "Edit profile: Your photo header for accounts too",
+   "History: photos saved per profile, with a remove button"
+  ]
+ },
+ {
   "version": "1.47.14",
   "versionCode": 235,
   "date": "2026-12-07",

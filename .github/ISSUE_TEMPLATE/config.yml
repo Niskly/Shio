@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Guides and FAQ
+    url: https://github.com/Niskly/Shio/tree/main/website/src/docs
+    about: Installing, extensions, sync and troubleshooting

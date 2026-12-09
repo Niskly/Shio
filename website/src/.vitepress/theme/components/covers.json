@@ -1,0 +1,248 @@
+{
+ "manga": [
+  {
+   "title": "Chainsaw Man",
+   "cover": "/covers/manga-0.webp",
+   "score": 84,
+   "eps": null,
+   "chs": 232,
+   "format": "MANGA"
+  },
+  {
+   "title": "Solo Leveling",
+   "cover": "/covers/manga-1.webp",
+   "score": 84,
+   "eps": null,
+   "chs": 201,
+   "format": "MANGA"
+  },
+  {
+   "title": "Jujutsu Kaisen",
+   "cover": "/covers/manga-2.webp",
+   "score": 80,
+   "eps": null,
+   "chs": 272,
+   "format": "MANGA"
+  },
+  {
+   "title": "Berserk",
+   "cover": "/covers/manga-3.webp",
+   "score": 92,
+   "eps": null,
+   "chs": null,
+   "format": "MANGA"
+  },
+  {
+   "title": "One Piece",
+   "cover": "/covers/manga-4.webp",
+   "score": 91,
+   "eps": null,
+   "chs": null,
+   "format": "MANGA"
+  },
+  {
+   "title": "Attack on Titan",
+   "cover": "/covers/manga-5.webp",
+   "score": 84,
+   "eps": null,
+   "chs": 141,
+   "format": "MANGA"
+  },
+  {
+   "title": "Demon Slayer: Kimetsu no Yaiba",
+   "cover": "/covers/manga-6.webp",
+   "score": 79,
+   "eps": null,
+   "chs": 207,
+   "format": "MANGA"
+  },
+  {
+   "title": "Tokyo Ghoul",
+   "cover": "/covers/manga-7.webp",
+   "score": 85,
+   "eps": null,
+   "chs": 144,
+   "format": "MANGA"
+  },
+  {
+   "title": "Goodnight Punpun",
+   "cover": "/covers/manga-8.webp",
+   "score": 88,
+   "eps": null,
+   "chs": 147,
+   "format": "MANGA"
+  },
+  {
+   "title": "My Hero Academia",
+   "cover": "/covers/manga-9.webp",
+   "score": 77,
+   "eps": null,
+   "chs": 432,
+   "format": "MANGA"
+  }
+ ],
+ "anime": [
+  {
+   "title": "Attack on Titan",
+   "cover": "/covers/anime-0.webp",
+   "score": 85,
+   "eps": 25,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "Demon Slayer: Kimetsu no Yaiba",
+   "cover": "/covers/anime-1.webp",
+   "score": 82,
+   "eps": 26,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "JUJUTSU KAISEN",
+   "cover": "/covers/anime-2.webp",
+   "score": 84,
+   "eps": 24,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "Death Note",
+   "cover": "/covers/anime-3.webp",
+   "score": 84,
+   "eps": 37,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "My Hero Academia",
+   "cover": "/covers/anime-4.webp",
+   "score": 76,
+   "eps": 13,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "Hunter x Hunter (2011)",
+   "cover": "/covers/anime-5.webp",
+   "score": 89,
+   "eps": 148,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "One-Punch Man",
+   "cover": "/covers/anime-6.webp",
+   "score": 82,
+   "eps": 12,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "ONE PIECE",
+   "cover": "/covers/anime-7.webp",
+   "score": 87,
+   "eps": null,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "Tokyo Ghoul",
+   "cover": "/covers/anime-8.webp",
+   "score": 76,
+   "eps": 12,
+   "chs": null,
+   "format": "TV"
+  },
+  {
+   "title": "Attack on Titan Season 2",
+   "cover": "/covers/anime-9.webp",
+   "score": 85,
+   "eps": 12,
+   "chs": null,
+   "format": "TV"
+  }
+ ],
+ "novel": [
+  {
+   "title": "Classroom of the Elite",
+   "cover": "/covers/novel-0.webp",
+   "score": 84,
+   "eps": null,
+   "chs": 110,
+   "format": "NOVEL"
+  },
+  {
+   "title": "Mushoku Tensei: Jobless Reincarnation",
+   "cover": "/covers/novel-1.webp",
+   "score": 85,
+   "eps": null,
+   "chs": 334,
+   "format": "NOVEL"
+  },
+  {
+   "title": "Three Days of Happiness",
+   "cover": "/covers/novel-2.webp",
+   "score": 88,
+   "eps": null,
+   "chs": 15,
+   "format": "NOVEL"
+  },
+  {
+   "title": "Re:ZERO -Starting Life in Another World-",
+   "cover": "/covers/novel-3.webp",
+   "score": 88,
+   "eps": null,
+   "chs": null,
+   "format": "NOVEL"
+  },
+  {
+   "title": "The Empty Box and Zeroth Maria",
+   "cover": "/covers/novel-4.webp",
+   "score": 85,
+   "eps": null,
+   "chs": 254,
+   "format": "NOVEL"
+  },
+  {
+   "title": "86―EIGHTY-SIX",
+   "cover": "/covers/novel-5.webp",
+   "score": 88,
+   "eps": null,
+   "chs": null,
+   "format": "NOVEL"
+  },
+  {
+   "title": "My Youth Romantic Comedy Is Wrong, As I Expected",
+   "cover": "/covers/novel-6.webp",
+   "score": 85,
+   "eps": null,
+   "chs": 168,
+   "format": "NOVEL"
+  },
+  {
+   "title": "Bakemonogatari: Monster Tale",
+   "cover": "/covers/novel-7.webp",
+   "score": 88,
+   "eps": null,
+   "chs": 41,
+   "format": "NOVEL"
+  },
+  {
+   "title": "Spice & Wolf",
+   "cover": "/covers/novel-8.webp",
+   "score": 87,
+   "eps": null,
+   "chs": null,
+   "format": "NOVEL"
+  },
+  {
+   "title": "That Time I Got Reincarnated as a Slime",
+   "cover": "/covers/novel-9.webp",
+   "score": 84,
+   "eps": null,
+   "chs": 168,
+   "format": "NOVEL"
+  }
+ ]
+}

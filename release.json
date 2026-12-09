@@ -1,0 +1,15 @@
+{
+  "version": "1.47.14",
+  "versionCode": 235,
+  "date": "2026-12-07",
+  "min_android": "8.0",
+  "notes": [
+    "Appearance → Display: Night / Day, light theme tinted like the site",
+    "Reader footers use the theme text (manga + novel)",
+    "Video player buttons and labels are white on video",
+    "Covers page loader matches the browse size",
+    "Profile banner flush to the top in fullscreen"
+  ],
+  "captcha_url": "https://shio-captcha.shioapp.workers.dev",
+  "lists_version": 202611081521
+}

@@ -1,0 +1,103 @@
+/* Shio site: black and cream, like the app's default theme */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../../fonts/Inter-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../../fonts/Inter-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../../fonts/Inter-SemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../../fonts/Inter-Bold.otf') format('opentype');
+  font-weight: 700 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Marker';
+  src: url('/fonts/PermanentMarker.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root,
+.dark {
+  /* the app's surfaces */
+  --s-bg: #000000;
+  --s-panel: #0e0e0e;
+  --s-panel2: #1a1a1a;
+  --s-line: #000000;
+  --s-text: #f3e9d2;
+  --s-muted: #8a8a8a;
+  --s-radius: 2px;
+  --s-marker: 'Marker', 'Inter', sans-serif;
+
+  --vp-font-family-base: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --vp-font-family-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --vp-c-bg: var(--s-bg);
+  --vp-c-bg-alt: var(--s-panel);
+  --vp-c-bg-elv: var(--s-panel);
+  --vp-c-bg-soft: var(--s-panel2);
+  --vp-c-border: var(--s-line);
+  --vp-c-divider: var(--s-line);
+  --vp-c-gutter: var(--s-line);
+
+  --vp-c-text-1: var(--s-text);
+  --vp-c-text-2: var(--s-muted);
+  --vp-c-text-3: var(--s-muted);
+
+  --vp-c-brand-1: #f3e9d2;
+  --vp-c-brand-2: #e3d5b4;
+  --vp-c-brand-3: #f3e9d2;
+  --vp-c-brand-soft: rgba(243, 233, 210, 0.08);
+
+  --vp-c-default-1: var(--s-line);
+  --vp-c-default-2: #303030;
+  --vp-c-default-3: #3a3a3a;
+  --vp-c-default-soft: var(--s-panel2);
+
+  --vp-c-tip-1: #f3e9d2;
+  --vp-c-tip-2: #f3e9d2;
+  --vp-c-tip-3: #f3e9d2;
+  --vp-c-tip-soft: var(--s-panel2);
+  --vp-c-note-soft: var(--s-panel2);
+  --vp-c-warning-soft: #1f1a0c;
+  --vp-c-danger-soft: #1f0c0c;
+
+  --vp-button-brand-bg: #f3e9d2;
+  --vp-button-brand-text: #000000;
+  --vp-button-brand-border: #f3e9d2;
+  --vp-button-brand-hover-bg: #e3d5b4;
+  --vp-button-brand-hover-text: #000000;
+  --vp-button-brand-hover-border: #e3d5b4;
+  --vp-button-brand-active-bg: #d9c9a4;
+  --vp-button-brand-active-text: #000000;
+  --vp-button-brand-active-border: #d9c9a4;
+
+  --vp-nav-bg-color: var(--s-bg);
+  --vp-nav-screen-bg-color: var(--s-bg);
+  --vp-sidebar-bg-color: var(--s-bg);
+  --vp-local-search-bg: var(--s-panel);
+  --vp-local-search-result-bg: var(--s-panel2);
+  --vp-local-search-highlight-bg: #f3e9d2;
+  --vp-local-search-highlight-text: #000000;
+
+  --vp-code-block-bg: var(--s-panel);
+  --vp-code-bg: var(--s-panel2);
+  --vp-code-color: #f3e9d2;
+  --vp-custom-block-tip-bg: var(--s-panel);
+  --vp-custom-block-tip-border: var(--s-line);
+  --vp-custom-block-info-bg: var(--s-panel);
+  --vp-custom-block-info-border: var(--s-line);
+}

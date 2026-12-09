@@ -2,17 +2,16 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.8",
-  "versionCode": 249,
+  "version": "1.0.9",
+  "versionCode": 250,
   "date": "2026-12-09",
   "notes": [
-    "Appearance: pencil on each theme, saved per theme, Reset, Custom preview",
-    "Themes: day outlines pure black, previews follow day and night",
-    "Cover titles: under the cover by default",
-    "Avatar decorations: no flash in Who's reading or on tab switches",
-    "Extension settings: on off switches match the app settings toggles",
-    "Reader: WebView button opens the chapter on the site",
-    "Updates: APK now downloads from a faster CDN"
+    "Appearance: fullscreen toggle no longer shifts layout",
+    "Themes: custom card follows day and night mode",
+    "WebView: no longer shifts under fullscreen, works from manga and novel readers",
+    "Sources: chapter URLs fixed for AsuraScans and Valir, extensions resolve relative URLs",
+    "Who's reading: locked profile shows lock icon on pencil, prompts before editing",
+    "Edit profile: no flash when picking an image under fullscreen"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.8/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.9/shio.apk"
 }

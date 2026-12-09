@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.0.9",
+  "versionCode": 250,
+  "date": "2026-12-09",
+  "notes": [
+   "Appearance: fullscreen toggle no longer shifts layout",
+   "Themes: custom card follows day and night mode",
+   "WebView: no longer shifts under fullscreen, works from manga and novel readers",
+   "Sources: chapter URLs fixed for AsuraScans and Valir, extensions resolve relative URLs",
+   "Who's reading: locked profile shows lock icon on pencil, prompts before editing",
+   "Edit profile: no flash when picking an image under fullscreen"
+  ]
+ },
+ {
   "version": "1.0.8",
   "versionCode": 249,
   "date": "2026-12-09",

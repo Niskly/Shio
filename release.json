@@ -2,12 +2,11 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.14",
-  "versionCode": 255,
+  "version": "1.0.15",
+  "versionCode": 256,
   "date": "2026-12-09",
   "notes": [
-    "MangaBaka: restores connection when logging in on a new device",
-    "Who's reading: deco flash on entry fully fixed"
+    "Avatar decorations: smoother rendering on the profile picker"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.14/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.15/shio.apk"
 }

@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.26",
+  "versionCode": 267,
+  "date": "2026-12-10",
+  "notes": [
+   "Rendering: better rendering fof profile pics and avatar decoration"
+  ]
+ },
+ {
   "version": "1.0.21",
   "versionCode": 262,
   "date": "2026-12-09",

@@ -1,5 +1,22 @@
 [
  {
+  "version": "1.0.5",
+  "versionCode": 246,
+  "date": "2026-12-09",
+  "notes": [
+   "Connections: Sync now is the only full merge, statuses and progress still push as you read and watch",
+   "Connections: Comick, AniList and MangaBaka ask guests to log in instead of connecting",
+   "Profiles: Your photo and upload show on a signed in profile even while Guest is open",
+   "Profiles: History keeps the last 5 photos, the oldest is replaced when you add a new one",
+   "Profiles: the border moves to the photo you pick as soon as you pick it",
+   "Profiles: the 5 photos save to your shios.me profile, not just this phone",
+   "Profiles: guests get Edit banner in Settings and a banner header like an account",
+   "Appearance: theme cards keep a black outline in day mode",
+   "Appearance: pencil edits a theme and saves it, Reset brings back its original colours",
+   "Appearance: the Custom card shows your custom theme instead of a plus"
+  ]
+ },
+ {
   "version": "1.0.0",
   "versionCode": 241,
   "date": "2026-12-09",

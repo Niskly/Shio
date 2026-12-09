@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.0.13",
+  "versionCode": 254,
+  "date": "2026-12-09",
+  "notes": [
+   "Import / Export: added novel import and export (AniList, MAL, Shio CSV)",
+   "Import / Export: added import and export backup"
+  ]
+ },
+ {
   "version": "1.0.10",
   "versionCode": 251,
   "date": "2026-12-09",

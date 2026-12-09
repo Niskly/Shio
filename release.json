@@ -2,19 +2,12 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.10",
-  "versionCode": 251,
+  "version": "1.0.13",
+  "versionCode": 254,
   "date": "2026-12-09",
   "notes": [
-    "Welcome: permissions step moved before folder, toggle switches instead of buttons",
-    "Who's reading: deco no longer flashes on picker open",
-    "Who's reading: locked profile shows lock icon on pencil, prompts before editing",
-    "Edit profile: no flash when picking an image under fullscreen",
-    "WebView: no longer shifts under fullscreen, works from manga and novel readers",
-    "Sources: chapter URLs fixed for AsuraScans and Valir, extensions resolve relative URLs",
-    "Themes: custom card follows day and night mode",
-    "Appearance: fullscreen toggle no longer shifts layout",
-    "Updates: APK now downloads from a faster CDN"
+    "Import / Export: added novel import and export (AniList, MAL, Shio CSV)",
+    "Import / Export: added import and export backup"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.10/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.13/shio.apk"
 }

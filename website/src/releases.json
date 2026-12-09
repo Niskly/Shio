@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.0.7",
+  "versionCode": 248,
+  "date": "2026-12-09",
+  "notes": [
+   "Appearance: pencil on each theme, saved per theme, Reset, Custom preview",
+   "Themes: day outlines pure black, previews follow day and night",
+   "Cover titles: under the cover by default",
+   "Avatar decorations: no flash in Who's reading or on tab switches",
+   "Extension settings: on off switches match the app settings toggles",
+   "Reader: WebView button opens the chapter on the site"
+  ]
+ },
+ {
   "version": "1.0.5",
   "versionCode": 246,
   "date": "2026-12-09",

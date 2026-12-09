@@ -2,11 +2,11 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.15",
-  "versionCode": 256,
+  "version": "1.0.19",
+  "versionCode": 260,
   "date": "2026-12-09",
   "notes": [
-    "Avatar decorations: smoother rendering on the profile picker"
+    "Who's reading: deco borders fixed (parallel async load prevents flash)"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.15/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.19/shio.apk"
 }

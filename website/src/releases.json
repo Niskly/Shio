@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.21",
+  "versionCode": 262,
+  "date": "2026-12-09",
+  "notes": [
+   "ChromeOS: tablet sheets (side panel + bordered X btn), no space above chapters (all series pages), more skeletons, deco flash fixed"
+  ]
+ },
+ {
   "version": "1.0.19",
   "versionCode": 260,
   "date": "2026-12-09",

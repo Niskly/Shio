@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.0.29",
+  "versionCode": 270,
+  "date": "2026-12-11",
+  "notes": [
+   "Video player: no more empty strip above the controls, in normal and fullscreen mode",
+   "Video player: plays in portrait, rotate button in the top bar, buttons fit a phone held upright",
+   "Player sheets use the normal sheet header (pill, centred title, no X) in landscape too",
+   "TV cast now works on most servers: the phone passes the stream on with the headers the TV can't send",
+   "Player settings: Fullscreen description capped at two lines"
+  ]
+ },
+ {
   "version": "1.0.28",
   "versionCode": 269,
   "date": "2026-12-11",

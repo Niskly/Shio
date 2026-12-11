@@ -2,15 +2,22 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.34",
-  "versionCode": 275,
+  "version": "1.0.35",
+  "versionCode": 276,
   "date": "2026-12-11",
   "notes": [
     "New Schedule page: calendar button on the anime home / browse / library / history pages",
-    "Schedule: date strip, filters and animated timetables grouped by time of day",
+    "Schedule: date strip, filters and timetables grouped by time of day",
     "Schedule: the date heads the list itself, above the first block",
     "Schedule: block headers keep the count on the right, and switching days no longer jumps",
-    "Schedule: loading uses the same spinner as Browse"
+    "Schedule: loading uses the same spinner as Browse",
+    "Schedule: wider day cells, packed a little closer together",
+    "Notifications: trash button on the right of every row",
+    "Notifications: swipe left to delete, same animation as History",
+    "Player: removed the PiP button, rotate icon matches the other buttons",
+    "Player: portrait subtitles sit on the video and never ride the controls",
+    "Player: landscape control bar back to the old layout",
+    "Player: new Auto rotate setting (player sheet + Settings → Video player)"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.34/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.35/shio.apk"
 }

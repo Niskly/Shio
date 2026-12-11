@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.0.36",
+  "versionCode": 277,
+  "date": "2026-12-11",
+  "notes": [
+   "Player: panel header band runs edge-to-edge under the camera cutout, and hugs the top in fullscreen",
+   "Notifications: empty Today block uses the same kaomoji empty state as the rest of the app"
+  ]
+ },
+ {
   "version": "1.0.35",
   "versionCode": 276,
   "date": "2026-12-11",

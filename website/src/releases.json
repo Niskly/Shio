@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.0.38",
+  "versionCode": 279,
+  "date": "2026-12-11",
+  "notes": [
+   "Sources: page revamp — local and outsourced in one list, filter by All / Local / Outsourced",
+   "Sources: language filter (tap the globe), multi-select, remembers your pick",
+   "Sources: disable and activate are plain icons like the rest of the app",
+   "Extensions: tap a row to open its page — works before installing too, with an Install button",
+   "Extension page: stats two per row, shorter tiles",
+   "Schedule: today is its own tile, the date header puts the library count on the right",
+   "Appearance: the theme pencil sits in the card corner"
+  ]
+ },
+ {
   "version": "1.0.37",
   "versionCode": 278,
   "date": "2026-12-11",

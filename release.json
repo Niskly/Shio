@@ -2,11 +2,11 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.26",
-  "versionCode": 267,
-  "date": "2026-12-10",
+  "version": "1.0.27",
+  "versionCode": 268,
+  "date": "2026-12-11",
   "notes": [
-    "Rendering: better rendering fof profile pics and avatar decoration"
+    "Fixed avatar decoration edges getting cut by a square on \"Who's reading?\""
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.26/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.27/shio.apk"
 }

@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.27",
+  "versionCode": 268,
+  "date": "2026-12-11",
+  "notes": [
+   "Fixed avatar decoration edges getting cut by a square on \"Who's reading?\""
+  ]
+ },
+ {
   "version": "1.0.26",
   "versionCode": 267,
   "date": "2026-12-10",

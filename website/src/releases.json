@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.0.34",
+  "versionCode": 275,
+  "date": "2026-12-11",
+  "notes": [
+   "New Schedule page: calendar button on the anime home / browse / library / history pages",
+   "Schedule: date strip, filters and animated timetables grouped by time of day",
+   "Schedule: the date heads the list itself, above the first block",
+   "Schedule: block headers keep the count on the right, and switching days no longer jumps",
+   "Schedule: loading uses the same spinner as Browse"
+  ]
+ },
+ {
   "version": "1.0.30",
   "versionCode": 271,
   "date": "2026-12-11",

@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.0.30",
+  "versionCode": 271,
+  "date": "2026-12-11",
+  "notes": [
+   "New Schedule page: calendar button on the anime home / browse / library / history pages",
+   "Schedule: date strip, format / genre / time-of-day / library filters, air time with countdown",
+   "Player: removed the PiP button",
+   "Player: rotate icon matches the other buttons",
+   "Player: portrait subtitles sit on the video and scale with it",
+   "Player: new Auto rotate setting (player sheet + Settings → Video player)",
+   "Player: landscape button bar back to the old layout, labels never wrap"
+  ]
+ },
+ {
   "version": "1.0.29",
   "versionCode": 270,
   "date": "2026-12-11",

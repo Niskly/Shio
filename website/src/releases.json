@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.37",
+  "versionCode": 278,
+  "date": "2026-12-11",
+  "notes": [
+   "Player: opens in landscape again (it was flipped back by the Auto rotate effect)"
+  ]
+ },
+ {
   "version": "1.0.36",
   "versionCode": 277,
   "date": "2026-12-11",

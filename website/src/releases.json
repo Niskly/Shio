@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.0.28",
+  "versionCode": 269,
+  "date": "2026-12-11",
+  "notes": [
+   "Decorations tab: list + thumbnails are cached, no re-downloading (much faster, better rendering)",
+   "Anime player: new Fullscreen toggle in the player settings and Settings > Video player, bars follow the controls without the video moving",
+   "Appearance: Import / Export added to every theme card's pencil editor",
+   "Anime home: New Episodes now loads live from AniList instead of waiting for the notification worker",
+   "Bigger image cache so covers and decorations stay cached"
+  ]
+ },
+ {
   "version": "1.0.27",
   "versionCode": 268,
   "date": "2026-12-11",

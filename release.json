@@ -2,11 +2,15 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.27",
-  "versionCode": 268,
+  "version": "1.0.28",
+  "versionCode": 269,
   "date": "2026-12-11",
   "notes": [
-    "Fixed avatar decoration edges getting cut by a square on \"Who's reading?\""
+    "Decorations tab: list + thumbnails are cached, no re-downloading (much faster, better rendering)",
+    "Anime player: new Fullscreen toggle in the player settings and Settings > Video player, bars follow the controls without the video moving",
+    "Appearance: Import / Export added to every theme card's pencil editor",
+    "Anime home: New Episodes now loads live from AniList instead of waiting for the notification worker",
+    "Bigger image cache so covers and decorations stay cached"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.27/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.28/shio.apk"
 }

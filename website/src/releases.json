@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.49",
+  "versionCode": 290,
+  "date": "2026-12-12",
+  "notes": [
+   "Watch party: fixed room visibility, privacy toggle, deep link sharing, and UI improvements"
+  ]
+ },
+ {
   "version": "1.0.47",
   "versionCode": 288,
   "date": "2026-12-12",

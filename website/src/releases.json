@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.0.39",
+  "versionCode": 280,
+  "date": "2026-12-12",
+  "notes": [
+   "Sources: filter label stays in text colour",
+   "Extensions: All pick shows a down arrow",
+   "Appearance: launcher icon and splash follow a pencil-edited theme"
+  ]
+ },
+ {
   "version": "1.0.38",
   "versionCode": 279,
   "date": "2026-12-11",

@@ -2,17 +2,13 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.38",
-  "versionCode": 279,
-  "date": "2026-12-11",
+  "version": "1.0.39",
+  "versionCode": 280,
+  "date": "2026-12-12",
   "notes": [
-    "Sources: page revamp — local and outsourced in one list, filter by All / Local / Outsourced",
-    "Sources: language filter (tap the globe), multi-select, remembers your pick",
-    "Sources: disable and activate are plain icons like the rest of the app",
-    "Extensions: tap a row to open its page — works before installing too, with an Install button",
-    "Extension page: stats two per row, shorter tiles",
-    "Schedule: today is its own tile, the date header puts the library count on the right",
-    "Appearance: the theme pencil sits in the card corner"
+    "Sources: filter label stays in text colour",
+    "Extensions: All pick shows a down arrow",
+    "Appearance: launcher icon and splash follow a pencil-edited theme"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.38/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.39/shio.apk"
 }

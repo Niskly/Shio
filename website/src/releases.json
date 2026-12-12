@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.43",
+  "versionCode": 284,
+  "date": "2026-12-12",
+  "notes": [
+   "Watch party: watch anime together with friends; fixed room page UI and chat"
+  ]
+ },
+ {
   "version": "1.0.42",
   "versionCode": 283,
   "date": "2026-12-12",

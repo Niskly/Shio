@@ -32,13 +32,14 @@
 
 :root,
 .dark {
-  /* the app's surfaces */
-  --s-bg: #000000;
-  --s-panel: #0e0e0e;
-  --s-panel2: #1a1a1a;
+  /* the app's surfaces — cream theme */
+  --s-bg: #f3eee7;
+  --s-panel: #faf7f2;
+  --s-panel2: #f1e1d9;
   --s-line: #000000;
-  --s-text: #f3e9d2;
-  --s-muted: #8a8a8a;
+  --s-text: #000000;
+  --s-muted: #8c6a5e;
+  --s-accent: #b57767;
   --s-radius: 2px;
   --s-marker: 'Marker', 'Inter', sans-serif;
 
@@ -57,45 +58,45 @@
   --vp-c-text-2: var(--s-muted);
   --vp-c-text-3: var(--s-muted);
 
-  --vp-c-brand-1: #f3e9d2;
-  --vp-c-brand-2: #e3d5b4;
-  --vp-c-brand-3: #f3e9d2;
-  --vp-c-brand-soft: rgba(243, 233, 210, 0.08);
+  --vp-c-brand-1: #b57767;
+  --vp-c-brand-2: #9a5e50;
+  --vp-c-brand-3: #b57767;
+  --vp-c-brand-soft: rgba(181, 119, 103, 0.12);
 
   --vp-c-default-1: var(--s-line);
-  --vp-c-default-2: #303030;
-  --vp-c-default-3: #3a3a3a;
+  --vp-c-default-2: #d0c4bc;
+  --vp-c-default-3: #c4b8b0;
   --vp-c-default-soft: var(--s-panel2);
 
-  --vp-c-tip-1: #f3e9d2;
-  --vp-c-tip-2: #f3e9d2;
-  --vp-c-tip-3: #f3e9d2;
+  --vp-c-tip-1: #b57767;
+  --vp-c-tip-2: #b57767;
+  --vp-c-tip-3: #b57767;
   --vp-c-tip-soft: var(--s-panel2);
   --vp-c-note-soft: var(--s-panel2);
-  --vp-c-warning-soft: #1f1a0c;
-  --vp-c-danger-soft: #1f0c0c;
+  --vp-c-warning-soft: #f5e8c8;
+  --vp-c-danger-soft: #f5d8d0;
 
-  --vp-button-brand-bg: #f3e9d2;
-  --vp-button-brand-text: #000000;
-  --vp-button-brand-border: #f3e9d2;
-  --vp-button-brand-hover-bg: #e3d5b4;
-  --vp-button-brand-hover-text: #000000;
-  --vp-button-brand-hover-border: #e3d5b4;
-  --vp-button-brand-active-bg: #d9c9a4;
-  --vp-button-brand-active-text: #000000;
-  --vp-button-brand-active-border: #d9c9a4;
+  --vp-button-brand-bg: #b57767;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-border: #b57767;
+  --vp-button-brand-hover-bg: #9a5e50;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-hover-border: #9a5e50;
+  --vp-button-brand-active-bg: #8a4e40;
+  --vp-button-brand-active-text: #ffffff;
+  --vp-button-brand-active-border: #8a4e40;
 
   --vp-nav-bg-color: var(--s-bg);
   --vp-nav-screen-bg-color: var(--s-bg);
   --vp-sidebar-bg-color: var(--s-bg);
   --vp-local-search-bg: var(--s-panel);
   --vp-local-search-result-bg: var(--s-panel2);
-  --vp-local-search-highlight-bg: #f3e9d2;
-  --vp-local-search-highlight-text: #000000;
+  --vp-local-search-highlight-bg: #b57767;
+  --vp-local-search-highlight-text: #ffffff;
 
   --vp-code-block-bg: var(--s-panel);
   --vp-code-bg: var(--s-panel2);
-  --vp-code-color: #f3e9d2;
+  --vp-code-color: #000000;
   --vp-custom-block-tip-bg: var(--s-panel);
   --vp-custom-block-tip-border: var(--s-line);
   --vp-custom-block-info-bg: var(--s-panel);

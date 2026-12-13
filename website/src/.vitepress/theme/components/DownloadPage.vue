@@ -106,7 +106,7 @@ const steps = [
 </template>
 
 <style scoped>
-.dl { color: #f3e9d2; }
+.dl { color: var(--s-text); }
 .t { margin: 0 0 12px !important; font-size: 40px !important; font-weight: 900; letter-spacing: -0.035em; line-height: 1.05; }
 .mk { font-family: var(--s-marker); font-weight: 400; letter-spacing: 0; }
 .lead { color: #cfcfcf; font-size: 16.5px; line-height: 1.6; margin: 0; }
@@ -114,7 +114,7 @@ const steps = [
 .icon { width: 72px; height: 72px; flex: none; margin: 0 !important; border-radius: var(--s-radius); }
 .info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
 .info b { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; }
-.info span { font-size: 13px; font-weight: 500; color: #f3e9d2; }
+.info span { font-size: 13px; font-weight: 500; color: var(--s-text); }
 .side { width: 260px; flex: none; display: flex; flex-direction: column; gap: 8px; }
 .chips { display: flex; gap: 6px; }
 .chips span { flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; padding: 6px 8px; font-size: 12.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); }
@@ -125,24 +125,24 @@ h2 .header-anchor { top: 0 !important; }
 .notes, .steps, .releases, .links { margin-top: 40px; }
 .releases table { margin: 16px 0 0 !important; }
 .releases th, .releases td { padding: 12px 16px !important; vertical-align: top; text-align: left; }
-.releases td.v { font-weight: 800; color: #f3e9d2; white-space: nowrap; }
+.releases td.v { font-weight: 800; color: var(--s-text); white-space: nowrap; }
 .releases td.d { color: var(--s-muted); white-space: nowrap; font-size: 14px; }
 .releases td ul { margin: 0 !important; padding-left: 18px !important; }
 .more-notes { display: block; margin: 4px 0 0 auto; padding: 0; background: none; border: 0; color: var(--s-accent, #7b9cbf); font-size: 13px; font-weight: 700; cursor: pointer; }
 .releases td li { margin: 0 0 4px !important; font-size: 14px; line-height: 1.5; color: #dcdcdc; }
 .notes .more-notes { margin-top: 12px; display: block; margin-left: auto; }
-.more { margin-top: 8px; width: 100%; padding: 12px; font-weight: 800; color: #f3e9d2; background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); cursor: pointer; }
+.more { margin-top: 8px; width: 100%; padding: 12px; font-weight: 800; color: var(--s-text); background: var(--s-panel2); border: 1px solid var(--s-panel2); border-radius: var(--s-radius); cursor: pointer; }
 .more:hover { background: #262626; border-color: #262626; }
 .link-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .link { display: flex; flex-direction: column; gap: 4px; padding: 18px 20px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius); text-decoration: none !important; }
 .link:hover { background: var(--s-panel2); border-color: var(--s-panel2); }
-.link b { font-size: 16px; font-weight: 800; color: #f3e9d2; }
+.link b { font-size: 16px; font-weight: 800; color: var(--s-text); }
 .link span { color: #bdbdbd; font-size: 14px; font-weight: 500; }
 .sub { margin: -6px 0 0 !important; color: var(--s-muted); font-size: 14.5px; }
-.sub b { color: #f3e9d2; }
+.sub b { color: var(--s-text); }
 .notes ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .notes li { display: flex; align-items: baseline; gap: 12px; margin: 0; color: #dcdcdc; font-size: 15px; line-height: 1.5; }
-.num { flex: none; min-width: 18px; font-family: var(--s-marker); font-size: 19px; line-height: 1; color: #f3e9d2; }
+.num { flex: none; min-width: 18px; font-family: var(--s-marker); font-size: 19px; line-height: 1; color: var(--s-text); }
 .steps ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .steps li { display: flex; gap: 16px; margin: 0; padding: 18px 20px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius); }
 .n { flex: none; display: grid; place-items: center; width: 32px; height: 32px; background: #f3e9d2; color: #000; font-weight: 900; border-radius: var(--s-radius); }

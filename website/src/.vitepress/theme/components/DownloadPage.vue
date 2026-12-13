@@ -112,7 +112,9 @@ const steps = [
 .lead { color: #cfcfcf; font-size: 16.5px; line-height: 1.6; margin: 0; }
 .card { display: flex; align-items: center; gap: 18px; margin-top: 24px; padding: 18px; background: var(--s-panel); border: 1px solid var(--s-panel); border-radius: var(--s-radius); }
 .icon { width: 72px; height: 72px; flex: none; margin: 0 !important; border-radius: var(--s-radius); }
-.dark .icon { filter: invert(1); }
+.dark .icon { filter: none; }
+.dark img.icon[src="/img/app-square.png"] { content: url("/img/app-icon-dark.png"); }
+.dark img.icon[src="/img/extension.png"] { content: url("/img/extension-dark.png"); }
 .info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
 .info b { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; }
 .info span { font-size: 13px; font-weight: 500; color: #f3e9d2; }

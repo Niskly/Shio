@@ -292,7 +292,7 @@ h1 {
 }
 @keyframes float { 50% { transform: translateX(-108%) translateY(-8px); } }
 .notif .ic { flex: none; width: 38px; height: 38px; border-radius: 8px; display: block; }
-.dark .notif .ic { filter: invert(1); }
+.dark .notif .ic { content: url("/img/app-icon-dark.png"); filter: none; }
 .nbody { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; }
 .nfade-enter-active, .nfade-leave-active { transition: opacity 0.25s ease; }
 .nfade-enter-from, .nfade-leave-to { opacity: 0; }

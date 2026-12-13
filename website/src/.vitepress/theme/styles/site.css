@@ -1,9 +1,31 @@
 /* Global look: flat black surfaces, thin #262626 lines, sharp 2px corners, no glow */
 
+/* ── Force override VitePress dark defaults ── */
+html.dark,
+html.dark body {
+  background: #ede6dc !important;
+  color: #000000 !important;
+  --vp-c-bg: #ede6dc !important;
+  --vp-c-bg-alt: #e5ddd2 !important;
+  --vp-c-bg-elv: #e5ddd2 !important;
+  --vp-c-bg-soft: #ddd3c6 !important;
+  --vp-c-text-1: #000000 !important;
+  --vp-c-text-2: #8c6a5e !important;
+  --vp-c-text-3: #8c6a5e !important;
+  --vp-c-border: #000000 !important;
+  --vp-c-divider: #c8b8ac !important;
+  --vp-c-gutter: #000000 !important;
+  --vp-nav-bg-color: #ede6dc !important;
+  --vp-sidebar-bg-color: #ede6dc !important;
+  --vp-nav-screen-bg-color: #ede6dc !important;
+  --vp-local-search-bg: #e5ddd2 !important;
+  --vp-code-block-bg: #e5ddd2 !important;
+  --vp-code-bg: #ddd3c6 !important;
+  --vp-code-color: #000000 !important;
+}
+
 html { background: var(--s-bg); color: var(--s-text); }
 body { -webkit-font-smoothing: antialiased; color: var(--s-text); }
-/* force VitePress content to always use our text color */
-.dark body, .dark .vp-doc, .dark .VPContent { color: var(--s-text) !important; }
 ::selection { background: var(--s-accent); color: #fff; }
 
 /* no blue tap flash / focus ring (keyboard focus still gets a white ring) */

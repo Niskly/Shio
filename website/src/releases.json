@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.54",
+  "versionCode": 295,
+  "date": "2026-12-13",
+  "notes": [
+   "New System Default theme, redesigned logo, and bug fixes"
+  ]
+ },
+ {
   "version": "1.0.53",
   "versionCode": 294,
   "date": "2026-12-13",

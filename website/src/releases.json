@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.52",
+  "versionCode": 293,
+  "date": "2026-12-13",
+  "notes": [
+   "Added lock server option in video player"
+  ]
+ },
+ {
   "version": "1.0.50",
   "versionCode": 291,
   "date": "2026-12-13",

@@ -48,7 +48,7 @@ withDefaults(defineProps<{ width?: number, time?: string }>(), { width: 270, tim
   font-size: calc(var(--pw) * 0.042);
   /* 1 Android dp (screen = 393 dp wide) */
   --dp: calc(var(--pw) * 0.00241);
-  color: var(--s-text);
+  color: #f3e9d2;
   isolation: isolate;
 }
 .status {

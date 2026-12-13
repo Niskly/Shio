@@ -15,6 +15,6 @@ function toggle() { isDark.value = !isDark.value }
 
 <style scoped>
 .theme-btn { display: grid; place-items: center; width: 36px; height: 36px; color: var(--s-muted); border-radius: var(--s-radius); transition: color 0.15s; }
-.theme-btn:hover { color: var(--s-text); }
+.theme-btn:hover { color: #f3e9d2; }
 .theme-btn svg { width: 20px; height: 20px; fill: currentColor; }
 </style>

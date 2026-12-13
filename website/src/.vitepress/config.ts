@@ -14,8 +14,8 @@ export default defineConfig({
   outDir: '../dist',
   cleanUrls: true,
   lastUpdated: false,
-  // follows OS dark/light; the navbar button lets users override
-  appearance: true,
+  // dark by default; the navbar button flips to light (stored by VitePress)
+  appearance: 'dark',
   title,
   titleTemplate: ':title | Shio',
   description,

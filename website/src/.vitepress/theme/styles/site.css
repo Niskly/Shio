@@ -3,24 +3,24 @@
 /* ── Force override VitePress dark defaults ── */
 html.dark,
 html.dark body {
-  background: #ede6dc !important;
+  background: #f3eee7 !important;
   color: #000000 !important;
-  --vp-c-bg: #ede6dc !important;
-  --vp-c-bg-alt: #e5ddd2 !important;
-  --vp-c-bg-elv: #e5ddd2 !important;
-  --vp-c-bg-soft: #ddd3c6 !important;
+  --vp-c-bg: #f3eee7 !important;
+  --vp-c-bg-alt: #faf7f2 !important;
+  --vp-c-bg-elv: #faf7f2 !important;
+  --vp-c-bg-soft: #f1e1d9 !important;
   --vp-c-text-1: #000000 !important;
   --vp-c-text-2: #8c6a5e !important;
   --vp-c-text-3: #8c6a5e !important;
   --vp-c-border: #000000 !important;
   --vp-c-divider: #c8b8ac !important;
   --vp-c-gutter: #000000 !important;
-  --vp-nav-bg-color: #ede6dc !important;
-  --vp-sidebar-bg-color: #ede6dc !important;
-  --vp-nav-screen-bg-color: #ede6dc !important;
-  --vp-local-search-bg: #e5ddd2 !important;
-  --vp-code-block-bg: #e5ddd2 !important;
-  --vp-code-bg: #ddd3c6 !important;
+  --vp-nav-bg-color: #f3eee7 !important;
+  --vp-sidebar-bg-color: #f3eee7 !important;
+  --vp-nav-screen-bg-color: #f3eee7 !important;
+  --vp-local-search-bg: #faf7f2 !important;
+  --vp-code-block-bg: #faf7f2 !important;
+  --vp-code-bg: #f1e1d9 !important;
   --vp-code-color: #000000 !important;
 }
 

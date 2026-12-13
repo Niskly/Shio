@@ -272,7 +272,7 @@ h1 {
 .word-enter-active, .word-leave-active { transition: opacity 0.28s ease, transform 0.28s ease, filter 0.28s ease; }
 .word-enter-from { opacity: 0; transform: translateY(0.35em); filter: blur(6px); }
 .word-leave-to { opacity: 0; transform: translateY(-0.35em); filter: blur(6px); }
-.lead { max-width: 540px; font-size: 18px; line-height: 1.6; color: #cfcfcf; }
+.lead { max-width: 540px; font-size: 18px; line-height: 1.6; color: var(--s-text); }
 .lead .short { display: none; }
 .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
 .ctas.center { justify-content: center; }

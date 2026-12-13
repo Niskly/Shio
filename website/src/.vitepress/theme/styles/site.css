@@ -1,8 +1,10 @@
 /* Global look: flat black surfaces, thin #262626 lines, sharp 2px corners, no glow */
 
-html { background: var(--s-bg); }
-body { -webkit-font-smoothing: antialiased; }
-::selection { background: var(--s-text); color: var(--s-bg); }
+html { background: var(--s-bg); color: var(--s-text); }
+body { -webkit-font-smoothing: antialiased; color: var(--s-text); }
+/* force VitePress content to always use our text color */
+.dark body, .dark .vp-doc, .dark .VPContent { color: var(--s-text) !important; }
+::selection { background: var(--s-accent); color: #fff; }
 
 /* no blue tap flash / focus ring (keyboard focus still gets a white ring) */
 * { -webkit-tap-highlight-color: transparent; }

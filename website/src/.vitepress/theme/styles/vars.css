@@ -54,6 +54,14 @@
   --s-accent: #b57767;
   --s-radius: 2px;
   --s-marker: 'Marker', 'Inter', sans-serif;
+  /* force VitePress to use our text color in dark mode */
+  --vp-c-text-1: #000000;
+  --vp-c-text-2: #8c6a5e;
+  --vp-c-text-3: #8c6a5e;
+  --vp-c-bg: #ede6dc;
+  --vp-c-bg-alt: #e5ddd2;
+  --vp-c-bg-elv: #e5ddd2;
+  --vp-c-bg-soft: #ddd3c6;
 }
 
 /* ── Shared VitePress tokens (reference --s-* vars) ── */

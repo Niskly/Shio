@@ -43,14 +43,14 @@
   --s-marker: 'Marker', 'Inter', sans-serif;
 }
 
-/* ── Night (dark mode) — dark warm variant ── */
+/* ── Night (dark mode) — slightly deeper cream, same family ── */
 .dark {
-  --s-bg: #1a1008;
-  --s-panel: #251810;
-  --s-panel2: #352318;
+  --s-bg: #ede6dc;
+  --s-panel: #e5ddd2;
+  --s-panel2: #ddd3c6;
   --s-line: #000000;
-  --s-text: #f3eee7;
-  --s-muted: #9e7a6a;
+  --s-text: #000000;
+  --s-muted: #8c6a5e;
   --s-accent: #b57767;
   --s-radius: 2px;
   --s-marker: 'Marker', 'Inter', sans-serif;

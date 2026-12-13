@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.0.53",
+  "versionCode": 294,
+  "date": "2026-12-13",
+  "notes": [
+   "Theme editor auto-saves live, lock server option, offline flicker fix"
+  ]
+ },
+ {
   "version": "1.0.52",
   "versionCode": 293,
   "date": "2026-12-13",

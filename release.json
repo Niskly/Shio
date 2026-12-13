@@ -2,11 +2,11 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.0.52",
-  "versionCode": 293,
+  "version": "1.0.53",
+  "versionCode": 294,
   "date": "2026-12-13",
   "notes": [
-    "Added lock server option in video player"
+    "Theme editor auto-saves live, lock server option, offline flicker fix"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.52/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.0.53/shio.apk"
 }

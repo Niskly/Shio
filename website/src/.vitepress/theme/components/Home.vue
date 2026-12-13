@@ -246,14 +246,14 @@ const faq = [
 }
 .wcol { display: flex; flex-direction: column; gap: 14px; animation: drift 90s linear infinite; will-change: transform; }
 .wcol.up { animation-direction: reverse; }
-.wcol img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; display: block; filter: grayscale(0.35) brightness(0.55) contrast(1.05); opacity: 0.55; }
+.wcol img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; display: block; filter: grayscale(0.5) brightness(0.7) contrast(0.9); opacity: 0.25; }
 @keyframes drift { from { transform: translateY(0); } to { transform: translateY(-50%); } }
 .wall::after {
   content: ''; position: absolute; inset: 0;
   background:
-    radial-gradient(ellipse 60% 70% at 30% 45%, rgba(243,238,231,0.92), rgba(243,238,231,0.55) 60%, transparent 100%),
-    linear-gradient(to bottom, #f3eee7 0%, rgba(243,238,231,0.55) 22%, rgba(243,238,231,0.55) 70%, #f3eee7 100%),
-    linear-gradient(to right, rgba(243,238,231,0.85), rgba(243,238,231,0.35) 55%, rgba(243,238,231,0.7));
+    radial-gradient(ellipse 60% 70% at 30% 45%, rgba(243,238,231,0.98), rgba(243,238,231,0.90) 60%, rgba(243,238,231,0.75) 100%),
+    linear-gradient(to bottom, #f3eee7 0%, rgba(243,238,231,0.90) 22%, rgba(243,238,231,0.90) 70%, #f3eee7 100%),
+    linear-gradient(to right, rgba(243,238,231,0.98), rgba(243,238,231,0.70) 55%, rgba(243,238,231,0.90));
 }
 .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; align-items: center; gap: 48px; }
 .eyebrow {

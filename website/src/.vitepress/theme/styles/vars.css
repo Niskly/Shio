@@ -43,25 +43,24 @@
   --s-marker: 'Marker', 'Inter', sans-serif;
 }
 
-/* ── Night (dark mode) — same cream, identical to day ── */
+/* ── Night (dark mode) — warm brown dark ── */
 .dark {
-  --s-bg: #f3eee7;
-  --s-panel: #faf7f2;
-  --s-panel2: #f1e1d9;
-  --s-line: #000000;
-  --s-text: #000000;
-  --s-muted: #8c6a5e;
-  --s-accent: #b57767;
+  --s-bg: #2a1a10;
+  --s-panel: #3a2518;
+  --s-panel2: #4a3020;
+  --s-line: #5a3a28;
+  --s-text: #f3eee7;
+  --s-muted: #a07860;
+  --s-accent: #c98870;
   --s-radius: 2px;
   --s-marker: 'Marker', 'Inter', sans-serif;
-  /* force VitePress to use our text color in dark mode */
-  --vp-c-text-1: #000000;
-  --vp-c-text-2: #8c6a5e;
-  --vp-c-text-3: #8c6a5e;
-  --vp-c-bg: #f3eee7;
-  --vp-c-bg-alt: #faf7f2;
-  --vp-c-bg-elv: #faf7f2;
-  --vp-c-bg-soft: #f1e1d9;
+  --vp-c-text-1: #f3eee7;
+  --vp-c-text-2: #a07860;
+  --vp-c-text-3: #a07860;
+  --vp-c-bg: #2a1a10;
+  --vp-c-bg-alt: #3a2518;
+  --vp-c-bg-elv: #3a2518;
+  --vp-c-bg-soft: #4a3020;
 }
 
 /* ── Shared VitePress tokens (reference --s-* vars) ── */

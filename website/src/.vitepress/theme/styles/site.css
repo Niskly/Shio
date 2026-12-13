@@ -3,25 +3,25 @@
 /* ── Force override VitePress dark defaults ── */
 html.dark,
 html.dark body {
-  background: #f3eee7 !important;
-  color: #000000 !important;
-  --vp-c-bg: #f3eee7 !important;
-  --vp-c-bg-alt: #faf7f2 !important;
-  --vp-c-bg-elv: #faf7f2 !important;
-  --vp-c-bg-soft: #f1e1d9 !important;
-  --vp-c-text-1: #000000 !important;
-  --vp-c-text-2: #8c6a5e !important;
-  --vp-c-text-3: #8c6a5e !important;
-  --vp-c-border: #000000 !important;
-  --vp-c-divider: #c8b8ac !important;
-  --vp-c-gutter: #000000 !important;
-  --vp-nav-bg-color: #f3eee7 !important;
-  --vp-sidebar-bg-color: #f3eee7 !important;
-  --vp-nav-screen-bg-color: #f3eee7 !important;
-  --vp-local-search-bg: #faf7f2 !important;
-  --vp-code-block-bg: #faf7f2 !important;
-  --vp-code-bg: #f1e1d9 !important;
-  --vp-code-color: #000000 !important;
+  background: #2a1a10 !important;
+  color: #f3eee7 !important;
+  --vp-c-bg: #2a1a10 !important;
+  --vp-c-bg-alt: #3a2518 !important;
+  --vp-c-bg-elv: #3a2518 !important;
+  --vp-c-bg-soft: #4a3020 !important;
+  --vp-c-text-1: #f3eee7 !important;
+  --vp-c-text-2: #a07860 !important;
+  --vp-c-text-3: #a07860 !important;
+  --vp-c-border: #5a3a28 !important;
+  --vp-c-divider: #5a3a28 !important;
+  --vp-c-gutter: #2a1a10 !important;
+  --vp-nav-bg-color: #2a1a10 !important;
+  --vp-sidebar-bg-color: #2a1a10 !important;
+  --vp-nav-screen-bg-color: #2a1a10 !important;
+  --vp-local-search-bg: #3a2518 !important;
+  --vp-code-block-bg: #3a2518 !important;
+  --vp-code-bg: #4a3020 !important;
+  --vp-code-color: #f3eee7 !important;
 }
 
 html { background: var(--s-bg); color: var(--s-text); }

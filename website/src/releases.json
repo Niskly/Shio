@@ -1,5 +1,22 @@
 [
  {
+  "version": "1.1.3",
+  "versionCode": 300,
+  "date": "2026-12-17",
+  "notes": [
+   "Wrap redesign: starry gradient pages, a new intro and a proper summary card",
+   "Animated avatars move in the profile button, watch party rooms and the profile picker",
+   "Removing your photo really removes it",
+   "Big GIF avatars and banners are shrunk and keep moving",
+   "Read continues on the source you were reading",
+   "Sources keep loading after you open the reader and show up in it",
+   "Sync now keeps running when you leave the page",
+   "Smoother saving while you read",
+   "Stats page opens without freezing",
+   "Fixes and improvements"
+  ]
+ },
+ {
   "version": "1.1.2",
   "versionCode": 299,
   "date": "2026-12-17",

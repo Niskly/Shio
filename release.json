@@ -2,20 +2,20 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.1.3",
-  "versionCode": 300,
-  "date": "2026-12-17",
+  "version": "1.1.4",
+  "versionCode": 301,
+  "date": "2026-12-18",
   "notes": [
+    "New AI Assistant: ask about manga, anime and novels, with images, editing, canvas documents and saved chats you can pin, rename and delete",
+    "On-device AI: install Gemma 4 or Qwen3 to use AI offline, free and unlimited",
     "Wrap redesign: starry gradient pages, a new intro and a proper summary card",
-    "Animated avatars move in the profile button, watch party rooms and the profile picker",
+    "Animated avatars move in the profile button, watch party rooms, the profile picker and AI chat",
     "Removing your photo really removes it",
     "Big GIF avatars and banners are shrunk and keep moving",
     "Read continues on the source you were reading",
     "Sources keep loading after you open the reader and show up in it",
     "Sync now keeps running when you leave the page",
-    "Smoother saving while you read",
-    "Stats page opens without freezing",
     "Fixes and improvements"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.3/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.4/shio.apk"
 }

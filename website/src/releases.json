@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.1.0",
+  "versionCode": 297,
+  "date": "2026-12-17",
+  "notes": [
+   "Monthly Wrap: your month in story pages with top series, streaks, genres and your reader type",
+   "New Stats page design with a Wrap button",
+   "New widgets: Reading time and Stats, plus restyled Last 7 days and Day streak in your theme",
+   "GIF and animated WebP avatars and banners",
+   "Decorations load instantly",
+   "Popular section on the Extensions pages",
+   "Pull to refresh on Watch party, party rooms and Schedule",
+   "Faster chapter images, fixed auto next episode, fullscreen no longer jumps while typing",
+   "Fixes and improvements"
+  ]
+ },
+ {
   "version": "1.0.54",
   "versionCode": 295,
   "date": "2026-12-13",

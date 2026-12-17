@@ -14,8 +14,8 @@ export default defineConfig({
   outDir: '../dist',
   cleanUrls: true,
   lastUpdated: false,
-  // dark by default; the navbar button flips to light (stored by VitePress)
-  appearance: 'dark',
+  // Cream (day) by default like the app; the navbar button switches to Black (night), stored by VitePress
+  appearance: true,
   title,
   titleTemplate: ':title | Shio',
   description,

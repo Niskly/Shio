@@ -1,21 +1,21 @@
-/* Global look: flat black surfaces, thin #262626 lines, sharp 2px corners, no glow */
+/* Global look: flat black surfaces, thin var(--s-hover) lines, sharp 2px corners, no glow */
 
 html { background: var(--s-bg); }
 body { -webkit-font-smoothing: antialiased; }
-::selection { background: #f3e9d2; color: #000000; }
+::selection { background: var(--s-accent); color: var(--s-on-accent); }
 
 /* no blue tap flash / focus ring (keyboard focus still gets a white ring) */
 * { -webkit-tap-highlight-color: transparent; }
 :focus { outline: none; }
-:focus-visible { outline: 2px solid #f3e9d2 !important; outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--s-text) !important; outline-offset: 2px; }
 button, a, summary { -webkit-touch-callout: none; }
 
 /* scrollbars everywhere = the app's sheets: thin, square, no arrows */
-* { scrollbar-width: thin; scrollbar-color: #2e2e2e transparent; }
+* { scrollbar-width: thin; scrollbar-color: var(--s-thumb) transparent; }
 ::-webkit-scrollbar { width: 4px; height: 4px; }
 ::-webkit-scrollbar-track { background: transparent; }
-::-webkit-scrollbar-thumb { background: #2e2e2e; border-radius: 0; }
-::-webkit-scrollbar-thumb:hover { background: #4a4a4a; }
+::-webkit-scrollbar-thumb { background: var(--s-thumb); border-radius: 0; }
+::-webkit-scrollbar-thumb:hover { background: var(--s-muted); }
 ::-webkit-scrollbar-button, ::-webkit-scrollbar-corner { display: none; background: transparent; }
 
 /* ── navbar ── */
@@ -46,7 +46,7 @@ button, a, summary { -webkit-touch-callout: none; }
 /* the menus scroll with the page's thin square bar, not the browser default */
 .VPSidebar, .VPNavScreen, .VPLocalSearchBox .results {
   scrollbar-width: thin;
-  scrollbar-color: #2e2e2e transparent;
+  scrollbar-color: var(--s-thumb) transparent;
   overscroll-behavior: contain;
 }
 .VPSidebar::-webkit-scrollbar, .VPNavScreen::-webkit-scrollbar, .VPLocalSearchBox .results::-webkit-scrollbar {
@@ -55,9 +55,9 @@ button, a, summary { -webkit-touch-callout: none; }
 .VPSidebar::-webkit-scrollbar-track, .VPNavScreen::-webkit-scrollbar-track,
 .VPLocalSearchBox .results::-webkit-scrollbar-track { background: transparent; }
 .VPSidebar::-webkit-scrollbar-thumb, .VPNavScreen::-webkit-scrollbar-thumb,
-.VPLocalSearchBox .results::-webkit-scrollbar-thumb { background: #2e2e2e; border-radius: 0; }
+.VPLocalSearchBox .results::-webkit-scrollbar-thumb { background: var(--s-thumb); border-radius: 0; }
 .VPSidebar::-webkit-scrollbar-thumb:hover, .VPNavScreen::-webkit-scrollbar-thumb:hover,
-.VPLocalSearchBox .results::-webkit-scrollbar-thumb:hover { background: #4a4a4a; }
+.VPLocalSearchBox .results::-webkit-scrollbar-thumb:hover { background: var(--s-muted); }
 .VPSidebar::-webkit-scrollbar-button, .VPNavScreen::-webkit-scrollbar-button,
 .VPLocalSearchBox .results::-webkit-scrollbar-button,
 .VPSidebar::-webkit-scrollbar-corner, .VPNavScreen::-webkit-scrollbar-corner {
@@ -75,9 +75,9 @@ button, a, summary { -webkit-touch-callout: none; }
 .vp-doc h1 { font-weight: 900; letter-spacing: -0.03em; }
 .vp-doc h2 { font-weight: 800; letter-spacing: -0.02em; border-top: 1px solid var(--s-line); }
 .vp-doc h3 { font-weight: 700; }
-.vp-doc p, .vp-doc li { color: #d6d6d6; }
+.vp-doc p, .vp-doc li { color: var(--s-soft); }
 .vp-doc strong { color: var(--s-text); }
-.vp-doc a { color: var(--s-text); text-decoration: underline; text-decoration-color: #555; text-underline-offset: 3px; font-weight: 600; }
+.vp-doc a { color: var(--s-text); text-decoration: underline; text-decoration-color: var(--s-muted); text-underline-offset: 3px; font-weight: 600; }
 .vp-doc a:hover { text-decoration-color: var(--s-text); }
 .vp-doc :not(pre) > code { border-radius: var(--s-radius); color: var(--s-text); background: var(--s-panel2); }
 .vp-doc div[class*='language-'] { border-radius: var(--s-radius); border: 1px solid var(--s-panel); }
@@ -89,9 +89,9 @@ button, a, summary { -webkit-touch-callout: none; }
 .vp-doc kbd { border-radius: var(--s-radius); background: var(--s-panel2); border: 1px solid var(--s-panel2); padding: 1px 6px; font-size: 0.9em; }
 .vp-doc .custom-block { border-radius: var(--s-radius); border: 1px solid var(--s-panel); background: var(--s-panel); }
 .vp-doc .custom-block .custom-block-title { color: var(--s-text); font-weight: 800; text-transform: uppercase; font-size: 12px; letter-spacing: 0.08em; }
-.vp-doc .custom-block.warning { border-color: #17140a; background: #17140a; }
-.vp-doc .custom-block.danger { border-color: #170a0a; background: #170a0a; }
-.vp-doc .custom-block p { color: #d6d6d6; }
+.vp-doc .custom-block.warning { border-color: var(--s-warn); background: var(--s-warn); }
+.vp-doc .custom-block.danger { border-color: var(--s-warn); background: var(--s-warn); }
+.vp-doc .custom-block p { color: var(--s-soft); }
 .vp-doc img { border-radius: var(--s-radius); }
 
 .VPDocAsideOutline .outline-title { text-transform: uppercase; font-weight: 800; letter-spacing: 0.08em; font-size: 12px; }
@@ -107,14 +107,14 @@ button, a, summary { -webkit-touch-callout: none; }
 @media (min-width: 960px) { .VPContent.is-home, .VPContent:has(.s-page) { padding-top: var(--vp-nav-height) !important; } }
 
 /* simple text pages (extensions, privacy) in the custom page layout */
-.s-narrow { max-width: 860px; margin: 0 auto; padding: 56px 24px 96px; color: #d6d6d6; }
-.s-narrow h1 { margin: 10px 0 14px; color: #f3e9d2; font-size: clamp(36px, 5vw, 52px); font-weight: 900; letter-spacing: -0.04em; line-height: 1.05; }
-.s-narrow h2 { margin: 40px 0 10px; color: #f3e9d2; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.s-narrow { max-width: 860px; margin: 0 auto; padding: 56px 24px 96px; color: var(--s-soft); }
+.s-narrow h1 { margin: 10px 0 14px; color: var(--s-text); font-size: clamp(36px, 5vw, 52px); font-weight: 900; letter-spacing: -0.04em; line-height: 1.05; }
+.s-narrow h2 { margin: 40px 0 10px; color: var(--s-text); font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
 .s-narrow p { font-size: 16px; line-height: 1.7; margin: 0 0 14px; }
-.s-narrow strong { color: #f3e9d2; }
-.s-narrow a { color: #f3e9d2; font-weight: 700; text-underline-offset: 3px; }
-.s-narrow .custom-block { margin-top: 28px; padding: 16px 18px; border: 1px solid #17140a; background: #17140a; border-radius: var(--s-radius); }
-.s-narrow .custom-block-title { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: #f3e9d2; }
+.s-narrow strong { color: var(--s-text); }
+.s-narrow a { color: var(--s-text); font-weight: 700; text-underline-offset: 3px; }
+.s-narrow .custom-block { margin-top: 28px; padding: 16px 18px; border: 1px solid var(--s-warn); background: var(--s-warn); border-radius: var(--s-radius); }
+.s-narrow .custom-block-title { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--s-text); }
 .s-narrow .custom-block p { margin: 0; font-size: 15px; }
 .s-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--s-muted); }
 
@@ -138,20 +138,20 @@ button, a, summary { -webkit-touch-callout: none; }
 .VPLocalSearchBox .search-bar { background: var(--s-panel2) !important; border: 1px solid var(--s-panel2) !important; border-radius: var(--s-radius) !important; }
 .VPLocalSearchBox .search-bar:focus-within { border-color: var(--s-panel2) !important; }
 .VPLocalSearchBox .search-input,
-.VPLocalSearchBox input { outline: none !important; box-shadow: none !important; border: 0 !important; background: transparent !important; color: #f3e9d2; }
+.VPLocalSearchBox input { outline: none !important; box-shadow: none !important; border: 0 !important; background: transparent !important; color: var(--s-text); }
 .VPLocalSearchBox input:focus, .VPLocalSearchBox input:focus-visible { outline: none !important; }
 .VPLocalSearchBox .search-icon, .VPLocalSearchBox .search-actions button { color: var(--s-muted) !important; }
-.VPLocalSearchBox .search-actions button:hover { color: #f3e9d2 !important; }
+.VPLocalSearchBox .search-actions button:hover { color: var(--s-text) !important; }
 .VPLocalSearchBox .results { gap: 4px; }
 .VPLocalSearchBox .result { background: var(--s-bg) !important; border: 1px solid var(--s-bg) !important; border-radius: var(--s-radius) !important; outline: none !important; }
 .VPLocalSearchBox .result.selected { background: var(--s-panel2) !important; border-color: var(--s-panel2) !important; }
 .VPLocalSearchBox .result:focus-visible { outline: none !important; }
-.VPLocalSearchBox .titles { color: #f3e9d2; font-weight: 600; }
+.VPLocalSearchBox .titles { color: var(--s-text); font-weight: 600; }
 .VPLocalSearchBox .title-icon { color: var(--s-muted) !important; }
 .VPLocalSearchBox .excerpt { color: var(--s-muted) !important; }
-.VPLocalSearchBox mark { background: transparent !important; color: #f3e9d2 !important; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.VPLocalSearchBox mark { background: transparent !important; color: var(--s-text) !important; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 .VPLocalSearchBox .search-keyboard-shortcuts { color: var(--s-muted); }
-.VPLocalSearchBox kbd { background: var(--s-panel2) !important; border: 1px solid var(--s-panel2) !important; border-radius: var(--s-radius) !important; box-shadow: none !important; color: #f3e9d2; }
+.VPLocalSearchBox kbd { background: var(--s-panel2) !important; border: 1px solid var(--s-panel2) !important; border-radius: var(--s-radius) !important; box-shadow: none !important; color: var(--s-text); }
 .VPLocalSearchBox .no-results { color: var(--s-muted); }
 
 /* search field: the browser's X = same size, colour and weight as the search icon (18px, muted) */
@@ -174,16 +174,12 @@ button, a, summary { -webkit-touch-callout: none; }
   .VPNavBar .divider-line, .VPNavBarAppearance::before, .VPNavBarSocialLinks::before { display: none !important; }
 }
 .VPNavScreenAppearance { background: var(--s-panel) !important; border-radius: var(--s-radius) !important; }
-.VPNavScreenAppearance .text { color: #f3e9d2 !important; font-weight: 600; }
+.VPNavScreenAppearance .text { color: var(--s-text) !important; font-weight: 600; }
 
-/* ── light theme = the dark site inverted (cream ↔ black); photos and covers turned back ── */
-html:not(.dark) { filter: invert(1) url(#shio-cream); background: #000; }
-html:not(.dark) img:not([src*="shio-white"]),
-html:not(.dark) video,
-html:not(.dark) .blur-src { filter: invert(1); }
-/* the blurred cover behind the mock series page keeps its own blur */
-html:not(.dark) .bd { filter: invert(1) blur(calc(4 * var(--dp))) !important; }
-
+/* search clear X: dark ink by day */
+html:not(.dark) .VPLocalSearchBox .search-input::-webkit-search-cancel-button:hover {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000000' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");
+}
 /* ── search on phones: full screen, the bar never scrolls away, results scroll inside ── */
 @media (max-width: 767px) {
   .VPLocalSearchBox { position: fixed !important; inset: 0 !important; z-index: 100; }
@@ -196,7 +192,7 @@ html:not(.dark) .bd { filter: invert(1) blur(calc(4 * var(--dp))) !important; }
     flex: none; position: sticky; top: 0; z-index: 2; margin: 10px 12px 6px !important; height: 46px;
   }
   .VPLocalSearchBox .search-input { font-size: 16px !important; } /* 16px = iOS doesn't zoom in */
-  .VPLocalSearchBox .back-button { display: grid !important; place-items: center; width: 40px; height: 40px; color: #f3e9d2 !important; }
+  .VPLocalSearchBox .back-button { display: grid !important; place-items: center; width: 40px; height: 40px; color: var(--s-text) !important; }
   .VPLocalSearchBox .back-button .vpi-arrow-left { width: 20px; height: 20px; }
   .VPLocalSearchBox .results {
     flex: 1; min-height: 0; overflow-y: auto !important; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;

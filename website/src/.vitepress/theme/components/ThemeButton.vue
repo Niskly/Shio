@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useData } from 'vitepress'
 
-/** Navbar theme button: moon while dark (default), sun while light. Light = the whole site inverted. */
+/** Navbar theme button: moon while light (tap for night), sun while dark. Light = Cream, dark = Black. */
 const { isDark } = useData()
 function toggle() { isDark.value = !isDark.value }
 </script>

@@ -33,16 +33,16 @@ const cols = [
 <style scoped>
 .foot { background: var(--s-panel); }
 .in { max-width: 1160px; margin: 0 auto; padding: 56px 24px 40px; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 32px; }
-.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #f3e9d2; font-family: var(--s-marker); font-size: 26px; }
+.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--s-text); font-family: var(--s-marker); font-size: 26px; }
 .brand p { margin: 14px 0 18px; color: var(--s-muted); font-size: 14px; max-width: 280px; line-height: 1.6; }
 /* icon only, like the navbar GitHub link: muted, white on hover, no box */
 .gh { display: inline-grid; place-items: center; width: 24px; height: 24px; color: var(--s-muted); text-decoration: none; }
-.gh:hover { color: #f3e9d2; }
+.gh:hover { color: var(--s-text); }
 .gh svg { width: 22px; height: 22px; fill: currentColor; }
 .col { display: flex; flex-direction: column; gap: 10px; }
 .col b { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 4px; }
 .col a { color: var(--s-muted); font-size: 14px; font-weight: 600; text-decoration: none; }
-.col a:hover { color: #f3e9d2; }
+.col a:hover { color: var(--s-text); }
 .base { max-width: 1160px; margin: 0 auto; padding: 20px 24px 32px; display: flex; justify-content: space-between; gap: 16px; color: var(--s-muted); font-size: 13px; font-weight: 500; }
 @media (max-width: 800px) {
   .in { grid-template-columns: 1fr 1fr; }

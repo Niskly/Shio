@@ -2,19 +2,22 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.1.0",
-  "versionCode": 297,
+  "version": "1.1.2",
+  "versionCode": 299,
   "date": "2026-12-17",
   "notes": [
-    "Monthly Wrap: your month in story pages with top series, streaks, genres and your reader type",
-    "New Stats page design with a Wrap button",
-    "New widgets: Reading time and Stats, plus restyled Last 7 days and Day streak in your theme",
-    "GIF and animated WebP avatars and banners",
-    "Decorations load instantly",
-    "Popular section on the Extensions pages",
-    "Pull to refresh on Watch party, party rooms and Schedule",
-    "Faster chapter images, fixed auto next episode, fullscreen no longer jumps while typing",
+    "Big GIF avatars and banners are shrunk and keep moving",
+    "Read continues on the source you were reading",
+    "Sources keep loading after you open the reader and show up in it",
+    "Sync now keeps running when you leave the page",
+    "Smoother saving while you read",
+    "Stats page opens without freezing",
+    "Animated avatars show in watch parties",
+    "Big files are refused instead of crashing",
+    "Fullscreen stays right after rotating",
+    "Day streak widget counts only days you read",
+    "Character and staff pages show bigger cards that follow Cards per row",
     "Fixes and improvements"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.0/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.2/shio.apk"
 }

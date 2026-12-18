@@ -2,17 +2,11 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.1.8",
-  "versionCode": 305,
+  "version": "1.1.10",
+  "versionCode": 307,
   "date": "2026-12-18",
   "notes": [
-    "New AI Assistant with saved chats you can pin, rename and delete",
-    "On-device AI models you can install and use offline",
-    "Wrap redesign",
-    "Animated avatars move in more places",
-    "Safer swipe to delete",
-    "Old owl notification icon is back",
-    "Fixes and improvements"
+    "Improvments"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.8/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.10/shio.apk"
 }

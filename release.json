@@ -2,17 +2,18 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.1.15",
-  "versionCode": 312,
+  "version": "1.1.17",
+  "versionCode": 314,
   "date": "2026-12-18",
   "notes": [
+    "Covers load more reliably, extension covers too",
+    "New crash screen with the reason, copy, share and safe start",
+    "Pick which pages show the AI button",
+    "MangaBaka stays connected on every device with your account",
     "App icon is the 汐 kanji in every theme",
     "New Episodes now shows the last episode of a season that just ended",
     "Video player back to the old layout",
-    "Image generation follows the model you picked",
-    "Photo and document buttons turn off when the model can't use them",
-    "Groq no longer hits the rate limit on your second message",
     "Fixes and improvements"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.15/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.17/shio.apk"
 }

@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.1.17",
+  "versionCode": 314,
+  "date": "2026-12-18",
+  "notes": [
+   "Covers load more reliably, extension covers too",
+   "New crash screen with the reason, copy, share and safe start",
+   "Pick which pages show the AI button",
+   "MangaBaka stays connected on every device with your account",
+   "App icon is the 汐 kanji in every theme",
+   "New Episodes now shows the last episode of a season that just ended",
+   "Video player back to the old layout",
+   "Fixes and improvements"
+  ]
+ },
+ {
   "version": "1.1.15",
   "versionCode": 312,
   "date": "2026-12-18",

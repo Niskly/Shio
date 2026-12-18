@@ -2,14 +2,14 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.1.11",
-  "versionCode": 308,
+  "version": "1.1.12",
+  "versionCode": 309,
   "date": "2026-12-18",
   "notes": [
     "New AI Assistant with saved chats you can pin, rename and delete",
     "Add your own AI keys for ChatGPT, Claude, Gemini, Grok, Groq and more, with usage for each key",
     "The AI can read your library, history, schedule and new chapters if you allow it",
-    "The AI can change your settings and make custom themes for you",
+    "The AI can change almost any setting, your UI style and theme colours",
     "Ask AI from the reader, novel reader and video player",
     "Send photos and documents, generate images and convert files",
     "Spoilers switch and AI button in Settings, AI Assistant",
@@ -18,5 +18,5 @@
     "Smaller app, on device models removed",
     "Fixes and improvements"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.11/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.12/shio.apk"
 }

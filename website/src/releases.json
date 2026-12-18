@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.1.13",
+  "versionCode": 310,
+  "date": "2026-12-18",
+  "notes": [
+   "Groq no longer hits the rate limit on your second message",
+   "Image generation now follows the model you picked",
+   "Image generation bar matches the edit bar",
+   "Clearer errors when a provider needs credits or asks you to wait",
+   "Fixes and improvements"
+  ]
+ },
+ {
   "version": "1.1.12",
   "versionCode": 309,
   "date": "2026-12-18",

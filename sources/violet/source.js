@@ -1,0 +1,1 @@
+source = wpSource({ seriesPath: "comics" });

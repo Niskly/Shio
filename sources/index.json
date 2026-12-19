@@ -1,0 +1,229 @@
+{
+  "format": 1,
+  "libs": {
+    "wp": 1,
+    "wpcomic": 1,
+    "vortex": 1,
+    "qi": 1,
+    "taro": 1,
+    "meow": 1
+  },
+  "sources": [
+    {
+      "id": "asura",
+      "name": "Asura Scans",
+      "base": "https://asurascans.com",
+      "version": 1,
+      "list": "asura"
+    },
+    {
+      "id": "diva",
+      "name": "Diva Scans",
+      "base": "https://divascans.org",
+      "version": 1,
+      "list": "diva"
+    },
+    {
+      "id": "ezmanga",
+      "name": "EzManga",
+      "base": "https://ezmanga.org",
+      "version": 1,
+      "list": "ezmanga",
+      "libs": [
+        "qi"
+      ]
+    },
+    {
+      "id": "genztoon",
+      "name": "GenzToon",
+      "base": "https://genztoons.net",
+      "version": 1,
+      "list": "genztoon",
+      "libs": [
+        "meow"
+      ]
+    },
+    {
+      "id": "hive",
+      "name": "Hive Toons",
+      "base": "https://hivetoons.org",
+      "version": 1,
+      "list": "hive",
+      "libs": [
+        "vortex"
+      ]
+    },
+    {
+      "id": "kayn",
+      "name": "Kayn Scans",
+      "base": "https://kaynscans.com",
+      "version": 1,
+      "list": "kayn"
+    },
+    {
+      "id": "lagoon",
+      "name": "Lagoon Scans",
+      "base": "https://lagoonscans.com",
+      "version": 1,
+      "list": "lagoon",
+      "libs": [
+        "wp"
+      ]
+    },
+    {
+      "id": "lua",
+      "name": "Lua Comic",
+      "base": "https://luacomic.org",
+      "version": 1,
+      "list": "lua"
+    },
+    {
+      "id": "mangadna",
+      "name": "MangaDNA",
+      "base": "https://mangadna.com",
+      "version": 1,
+      "list": "mangadna",
+      "libs": [
+        "wp"
+      ]
+    },
+    {
+      "id": "mangataro",
+      "name": "MangaTaro",
+      "base": "https://mangataro.org",
+      "version": 1,
+      "list": "mangataro",
+      "libs": [
+        "taro"
+      ]
+    },
+    {
+      "id": "mist",
+      "name": "Mist Scans",
+      "base": "https://mistscans.org",
+      "version": 1,
+      "list": "mist",
+      "libs": [
+        "meow"
+      ]
+    },
+    {
+      "id": "nuvia",
+      "name": "Nuvia Toon",
+      "base": "https://nuviatoon.org",
+      "version": 1,
+      "list": "nuvia"
+    },
+    {
+      "id": "nyx",
+      "name": "Nyx Scans",
+      "base": "https://nyxscans.com",
+      "version": 1,
+      "list": "nyx",
+      "libs": [
+        "vortex"
+      ]
+    },
+    {
+      "id": "qi",
+      "name": "Qi Manga",
+      "base": "https://qimanga.com",
+      "version": 1,
+      "list": "qi",
+      "libs": [
+        "qi"
+      ]
+    },
+    {
+      "id": "rinko",
+      "name": "Rinko Comics",
+      "base": "https://rinkocomics.com",
+      "version": 1,
+      "list": "rinko",
+      "libs": [
+        "wpcomic"
+      ]
+    },
+    {
+      "id": "rokari",
+      "name": "Rokari Comics",
+      "base": "https://rokaricomics.com",
+      "version": 1,
+      "list": "rokar",
+      "libs": [
+        "wp"
+      ]
+    },
+    {
+      "id": "roliascan",
+      "name": "RoliaScan",
+      "base": "https://roliascan.com",
+      "version": 1,
+      "list": "roliascan",
+      "libs": [
+        "taro"
+      ]
+    },
+    {
+      "id": "scythe",
+      "name": "Scythe Scans",
+      "base": "https://scythescans.com",
+      "version": 1,
+      "list": "scythe",
+      "libs": [
+        "wp"
+      ]
+    },
+    {
+      "id": "temple",
+      "name": "Temple Toons",
+      "base": "https://templecomic.com",
+      "version": 1,
+      "list": "temple"
+    },
+    {
+      "id": "thunder",
+      "name": "Thunder Scans",
+      "base": "https://en-thunderscans.com",
+      "version": 1,
+      "list": "thunder",
+      "libs": [
+        "wpcomic"
+      ]
+    },
+    {
+      "id": "toontop",
+      "name": "ToonTop",
+      "base": "https://toontop.io",
+      "version": 1,
+      "list": "toontop"
+    },
+    {
+      "id": "valir",
+      "name": "Valir Scans",
+      "base": "https://valirscans.org",
+      "version": 1,
+      "list": "valir"
+    },
+    {
+      "id": "violet",
+      "name": "Violet Scans",
+      "base": "https://violetmanga.com",
+      "version": 1,
+      "list": "violet",
+      "libs": [
+        "wp"
+      ]
+    },
+    {
+      "id": "vortex",
+      "name": "Vortex Scans",
+      "base": "https://vortexscans.org",
+      "version": 1,
+      "list": "vortex",
+      "libs": [
+        "vortex"
+      ]
+    }
+  ]
+}

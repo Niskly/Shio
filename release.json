@@ -2,13 +2,14 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.2.1",
-  "versionCode": 319,
+  "version": "1.2.2",
+  "versionCode": 320,
   "date": "2026-12-19",
   "notes": [
     "Lists look cleaner",
     "Add any series to a list with search, type and more",
+    "Create and edit list sheet matches Watch Party",
     "Fixes and improvements"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.2.1/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.2.2/shio.apk"
 }

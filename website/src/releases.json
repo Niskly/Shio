@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.2.2",
+  "versionCode": 320,
+  "date": "2026-12-19",
+  "notes": [
+   "Lists look cleaner",
+   "Add any series to a list with search, type and more",
+   "Create and edit list sheet matches Watch Party",
+   "Fixes and improvements"
+  ]
+ },
+ {
   "version": "1.2.1",
   "versionCode": 319,
   "date": "2026-12-19",

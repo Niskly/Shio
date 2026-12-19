@@ -2,14 +2,17 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202612191536,
-  "version": "1.2.2",
-  "versionCode": 320,
+  "version": "1.2.5",
+  "versionCode": 323,
   "date": "2026-12-19",
   "notes": [
-    "Lists look cleaner",
-    "Add any series to a list with search, type and more",
-    "Create and edit list sheet matches Watch Party",
+    "Sources now update without an app update",
+    "Mist Scans, GenzToon and Nyx work again",
+    "Fresh source lists with novels removed",
+    "Cleaner collection cards and pages",
+    "Tap a collection tag to find more lists",
+    "Source logos fixed and added",
     "Fixes and improvements"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.2.2/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.2.5/shio.apk"
 }

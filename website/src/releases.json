@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.2.5",
+  "versionCode": 323,
+  "date": "2026-12-19",
+  "notes": [
+   "Sources now update without an app update",
+   "Mist Scans, GenzToon and Nyx work again",
+   "Fresh source lists with novels removed",
+   "Cleaner collection cards and pages",
+   "Tap a collection tag to find more lists",
+   "Source logos fixed and added",
+   "Fixes and improvements"
+  ]
+ },
+ {
   "version": "1.2.2",
   "versionCode": 320,
   "date": "2026-12-19",

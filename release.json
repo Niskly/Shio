@@ -2,18 +2,11 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.1.18",
-  "versionCode": 315,
+  "version": "1.1.19",
+  "versionCode": 316,
   "date": "2026-12-19",
   "notes": [
-    "Fixed the app crashing on every start after restoring a backup",
-    "Cleaner crash screen with the full report",
-    "Covers load more reliably, extension covers too",
-    "Pick which pages show the AI button",
-    "MangaBaka stays connected on every device with your account",
-    "App icon is the 汐 kanji in every theme",
-    "New Episodes now shows the last episode of a season that just ended",
-    "Fixes and improvements"
+    "Fixed new episodes missing when a server is behind (e.g. The Apothecary Diaries S3 ep 12)"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.18/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.1.19/shio.apk"
 }

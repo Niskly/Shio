@@ -5,7 +5,7 @@ import { I } from './icons'
 /** Extension repos (keep in step with shios.me /downloads). "Add" opens the app: me.shios.app://add-repo?url=… */
 type Kind = 'manga' | 'anime' | 'novel'
 const repos: { kind: Kind, name: string, note: string, ext: number, nsfw: number, def?: boolean, url: string }[] = [
-  { kind: 'manga', name: 'Keiyoushi', note: 'The main Mihon repo', ext: 1556, nsfw: 436, def: true, url: 'https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.min.json' },
+  { kind: 'manga', name: 'Keiyoushi', note: 'The main Mihon repo', ext: 1556, nsfw: 436, def: true, url: 'https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb' },
   { kind: 'manga', name: 'MiguelMA3', note: 'Filtered copy of Keiyoushi', ext: 1242, nsfw: 674, url: 'https://raw.githubusercontent.com/MiguelMA3/mihon-extensions/repo/index.min.json' },
   { kind: 'manga', name: 'Cursed Yūzōnō', note: '18+ only', ext: 6, nsfw: 6, url: 'https://raw.githubusercontent.com/yuzono/cursed-manga-repo/repo/index.min.json' },
   { kind: 'manga', name: 'Kavita', note: 'Your own Kavita server', ext: 1, nsfw: 0, url: 'https://raw.githubusercontent.com/Kareadita/tach-extension/repo/index.min.json' },

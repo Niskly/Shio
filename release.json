@@ -2,20 +2,13 @@
   "min_android": "8.0",
   "captcha_url": "https://shio-captcha.shioapp.workers.dev",
   "lists_version": 202611081521,
-  "version": "1.2.0",
-  "versionCode": 318,
+  "version": "1.2.1",
+  "versionCode": 319,
   "date": "2026-12-19",
   "notes": [
-    "New Lists tab: make collections, share them and find lists from others",
-    "Filters and sorting for lists, with most viewed, newest, genres and more",
-    "Add a series to your lists from any series page",
-    "Downloads is now a tab in the bottom bar",
-    "AI button on Lists and collection pages",
-    "Fixed the app crashing on every start after restoring a backup",
-    "Episode lists show new episodes even when one server is behind",
-    "Cleaner crash screen with the full report",
-    "Covers load more reliably, extension covers too",
+    "Lists look cleaner",
+    "Add any series to a list with search, type and more",
     "Fixes and improvements"
   ],
-  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.2.0/shio.apk"
+  "apk_url": "https://github.com/Niskly/Shio/releases/download/v1.2.1/shio.apk"
 }

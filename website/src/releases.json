@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.2.8",
+  "versionCode": 326,
+  "date": "2026-12-19",
+  "notes": [
+   "Your photo shows again after removing it",
+   "Edit profile history is faster and smoother"
+  ]
+ },
+ {
   "version": "1.2.5",
   "versionCode": 323,
   "date": "2026-12-19",
